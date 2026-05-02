@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>YTN 〈THE PROMPT〉 — Jerry Kaplan Interview Guide</title>
+<style>
+  @page {
+    size: A4;
+    margin: 18mm 16mm 18mm 16mm;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: #ffffff;
+    color: #1a1a1a;
+    font-family: 'Noto Sans KR', 'Malgun Gothic', '맑은 고딕', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.55;
+  }
+  body { padding: 24px 28px; max-width: 820px; margin: 0 auto; }
+
+  .doc-header { border-bottom: 2px solid #1a1a1a; padding-bottom: 14px; margin-bottom: 22px; }
+  .doc-program { font-size: 11pt; letter-spacing: 0.18em; color: #555; margin-bottom: 4px; }
+  .doc-title { font-size: 24pt; font-weight: 800; letter-spacing: -0.02em; margin: 4px 0 6px 0; }
+  .doc-subtitle { font-size: 11pt; color: #444; font-style: italic; margin-bottom: 8px; }
+  .doc-quote { font-size: 11pt; color: #2a2a2a; font-style: italic; margin: 8px 0 0 0; padding-left: 12px; border-left: 3px solid #c8a25a; }
+
+  .info-table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 10pt; }
+  .info-table th, .info-table td { border: 1px solid #d0d0d0; padding: 7px 10px; text-align: left; vertical-align: top; }
+  .info-table th { background: #f5f1e8; font-weight: 700; width: 22%; color: #2a2a2a; }
+
+  h2.section { font-size: 14pt; font-weight: 800; margin: 28px 0 8px 0; padding: 8px 12px; background: #1a1a1a; color: #fff; letter-spacing: -0.01em; }
+  h2.section .ko { font-size: 10pt; opacity: 0.75; font-weight: 400; margin-left: 8px; }
+
+  h3.subsection { font-size: 12pt; font-weight: 700; margin: 22px 0 10px 0; padding-bottom: 4px; border-bottom: 1.5px solid #c8a25a; color: #1a1a1a; }
+  h3.subsection .ko { font-size: 9.5pt; color: #777; font-weight: 400; margin-left: 8px; }
+
+  .profile-block { background: #faf8f3; border-left: 4px solid #c8a25a; padding: 14px 16px; margin: 14px 0; font-size: 10pt; }
+  .profile-block .name-en { font-size: 13pt; font-weight: 700; margin-bottom: 4px; }
+  .profile-block ul { margin: 6px 0 0 0; padding-left: 18px; }
+  .profile-block li { margin: 2px 0; }
+
+  .three-col-block { margin: 12px 0; padding: 12px 14px; background: #f7f7f7; border-radius: 2px; }
+  .three-col-block .label { font-weight: 700; font-size: 10pt; letter-spacing: 0.06em; color: #555; margin-bottom: 6px; text-transform: uppercase; }
+  .three-col-block ol, .three-col-block ul { margin: 0; padding-left: 20px; }
+  .three-col-block li { margin: 3px 0; font-size: 10pt; }
+
+  .briefing-box { border: 1.5px solid #1a1a1a; padding: 14px 16px; margin: 14px 0; background: #fffdf7; }
+  .briefing-box .label { font-weight: 800; font-size: 9.5pt; letter-spacing: 0.1em; color: #1a1a1a; margin-bottom: 4px; text-transform: uppercase; }
+  .briefing-box .stage { font-size: 9pt; color: #888; font-style: italic; margin-bottom: 8px; }
+
+  .brief-line { margin: 8px 0; padding: 8px 12px; background: #fafaf5; border-left: 2px solid #c8a25a; }
+  .brief-line .en { font-style: italic; font-size: 10pt; color: #2a2a2a; margin-bottom: 3px; }
+  .brief-line .ko { font-size: 9pt; color: #666; }
+
+  .stage-item { margin: 12px 0; padding: 12px 14px; background: #fafafa; border-left: 3px solid #999; }
+  .stage-item .num { font-weight: 700; color: #c8a25a; margin-right: 6px; }
+  .stage-item .scene { font-weight: 600; font-size: 10.5pt; margin-bottom: 6px; color: #1a1a1a; }
+  .stage-item .stage-desc { font-size: 9pt; color: #888; font-style: italic; margin-bottom: 6px; }
+  .stage-item .en { font-style: italic; font-size: 10pt; margin: 4px 0; color: #2a2a2a; line-height: 1.7; }
+  .stage-item .ko { font-size: 9.5pt; color: #555; margin-top: 4px; }
+  .stage-item .note { font-size: 9pt; color: #777; margin-top: 6px; padding-top: 6px; border-top: 1px dashed #ccc; }
+  .stage-item .gift-name { font-weight: 700; color: #8b6f2e; font-size: 10pt; margin-top: 8px; }
+
+  .chapter-opener { margin: 14px 0; padding: 12px 14px; background: #f5f1e8; border-left: 3px solid #c8a25a; font-size: 10pt; }
+  .chapter-opener .label { font-size: 9pt; font-weight: 700; color: #8b6f2e; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 6px; }
+  .chapter-opener .en { font-style: italic; color: #2a2a2a; margin-bottom: 4px; }
+  .chapter-opener .ko { font-size: 9.5pt; color: #555; }
+
+  .overview-table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 9.5pt; }
+  .overview-table th, .overview-table td { border: 1px solid #d0d0d0; padding: 6px 9px; text-align: left; }
+  .overview-table th { background: #1a1a1a; color: #fff; font-weight: 600; }
+  .overview-table td.center { text-align: center; }
+
+  .qa-item { margin: 16px 0 22px 0; padding: 0; border-top: 1px solid #e0e0e0; padding-top: 14px; }
+  .qa-number { display: inline-block; background: #1a1a1a; color: #fff; font-weight: 700; font-size: 9.5pt; padding: 2px 8px; margin-right: 8px; letter-spacing: 0.05em; }
+  .qa-question-en { font-size: 11pt; font-weight: 700; color: #1a1a1a; line-height: 1.45; margin: 4px 0 4px 0; display: inline; }
+  .qa-question-ko { font-size: 9.5pt; color: #666; font-style: italic; margin: 4px 0 10px 0; border-left: 2px solid #ddd; padding-left: 8px; }
+
+  .qa-block { margin: 8px 0; padding: 8px 12px; background: #fafafa; font-size: 10pt; }
+  .qa-block .label { font-weight: 700; font-size: 9pt; letter-spacing: 0.08em; color: #555; text-transform: uppercase; margin-bottom: 4px; }
+  .qa-block.expected { background: #f7f4ec; border-left: 3px solid #c8a25a; }
+  .qa-block.expected .en-answer { font-style: italic; color: #2a2a2a; margin-bottom: 6px; }
+  .qa-block.expected .ko-summary { font-size: 9.5pt; color: #444; border-top: 1px dashed #d0c8a8; padding-top: 6px; }
+
+  .qa-block.quote { background: #fff8e8; border-left: 3px solid #d4a843; }
+  .qa-block.quote .quote-en { font-style: italic; color: #2a2a2a; }
+  .qa-block.quote .quote-ko { font-size: 9.5pt; color: #555; margin-top: 4px; }
+  .qa-block.quote .source { font-size: 9pt; color: #888; text-align: right; margin-top: 4px; }
+
+  .qa-block.followup { background: #f0f4f0; border-left: 3px solid #6b8e6b; }
+  .qa-block.followup .fu-en { font-style: italic; color: #2a2a2a; }
+  .qa-block.followup .fu-ko { font-size: 9.5pt; color: #555; margin-top: 4px; }
+  .qa-block.followup .fu-expected { font-size: 9.5pt; color: #444; margin-top: 6px; padding-top: 6px; border-top: 1px dashed #b8c8b8; }
+  .qa-block.followup .fu-expected .fu-en-line { font-style: italic; margin-bottom: 4px; }
+
+  .qa-keywords { margin-top: 8px; font-size: 9pt; color: #666; }
+  .qa-keywords .label { font-weight: 700; color: #1a1a1a; margin-right: 4px; }
+
+  .transition { margin: 18px 0 12px 0; padding: 10px 14px; background: #1a1a1a; color: #fff; font-size: 9.5pt; letter-spacing: 0.05em; }
+  .transition .label { font-weight: 700; color: #c8a25a; margin-right: 10px; text-transform: uppercase; font-size: 8.5pt; letter-spacing: 0.12em; }
+  .transition .en { font-style: italic; }
+  .transition .ko { font-size: 9pt; opacity: 0.75; margin-top: 3px; }
+
+  .doc-footer { margin-top: 30px; padding-top: 14px; border-top: 2px solid #1a1a1a; text-align: center; font-size: 9pt; color: #888; letter-spacing: 0.15em; }
+
+  @media print {
+    body { padding: 0; }
+    .qa-item { page-break-inside: avoid; }
+    .briefing-box, .stage-item { page-break-inside: avoid; }
+    h2.section, h3.subsection { page-break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="doc-header">
+  <div class="doc-program">YTN  〈THE PROMPT〉  ·  EP. JERRY KAPLAN</div>
+  <h1 class="doc-title">Jerry Kaplan</h1>
+  <div class="doc-subtitle">(가제) AI 시대는 인류의 황금기다!</div>
+  <div class="doc-quote">"It's more 'Star Trek' than 'Terminator.' But the transition will be protracted and brutal."</div>
+</header>
+
+<!-- INFO -->
+<table class="info-table">
+  <tr><th>Interviewee</th><td>Samuel Jerrold "Jerry" Kaplan — Stanford CodeX (Center for Legal Informatics)</td></tr>
+  <tr><th>Date / Place</th><td>May 6, 2026 (Wednesday) 3:00 PM · Jerry Kaplan's home, San Francisco</td></tr>
+  <tr><th>Theme</th><td>AI as Automation · Bubble &amp; Reality · Wealth Distribution · LLM Limits · Ethics &amp; Korea</td></tr>
+  <tr><th>Subtitle Tags</th><td>실리콘밸리의 인공지능 학자 · 실리콘밸리의 AI 사상가 · 인공지능의 빅뱅을 예견한 미래학자</td></tr>
+</table>
+
+<!-- PROFILE -->
+<h3 class="subsection">Profile <span class="ko">· 촬영안 약력</span></h3>
+<div class="profile-block">
+  <div class="name-en"><strong>제리 카플란 (Samuel Jerrold "Jerry" Kaplan, 1952.03.25~)</strong></div>
+  <div style="font-size:9.5pt; color:#666; margin-bottom:6px; font-style:italic;">컴퓨터 공학자 · 인공지능 학자 · 미래학자 · 기술 혁신가 · 기업가 · 작가</div>
+  <ul>
+    <li>현) 스탠퍼드대 CodeX 법정보학센터 Fellow · 컴퓨터과학과 Visiting Lecturer</li>
+    <li>스탠퍼드대에서 인공지능의 사회적·경제적·윤리적 영향에 관해 강의 — 특히 AI 윤리 명강의로 유명 (영상 비공개)</li>
+    <li>펜 컴퓨팅 &amp; 태블릿 컴퓨터 분야의 선구자 — 1987년 GO Corporation 창업 CEO</li>
+    <li>실리콘밸리에서 네 개의 스타트업 공동 창업 (Teknowledge, GO, Onsale, Winster)</li>
+    <li>학력: 펜실베이니아대 컴퓨터·정보과학 박사 · 시카고대 과학사·과학철학 학사</li>
+    <li>대표 저서 — <strong>인공지능 3부작 / 10년에 걸쳐 완성</strong>
+      <ul style="margin-top:4px;">
+        <li>『Humans Need Not Apply』 (2015) — 인공지능 시대를 예견한 책</li>
+        <li>『Artificial Intelligence: What Everyone Needs to Know』 (2016)</li>
+        <li>『Generative AI: What Everyone Needs to Know』 (2024) — 한국어판 〈제리 카플란 - 생성형 AI는 어떤 미래를 만드는가〉</li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+<div class="three-col-block">
+  <div class="label">⚫ 인물 소개 — 프로필 자막 참고</div>
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:6px;">
+    <div>
+      <div style="font-size:9pt; color:#8b6f2e; font-weight:700; letter-spacing:0.05em; margin-bottom:4px;">정체성 / 위상</div>
+      <ul style="margin:0; padding-left:18px;">
+        <li>실리콘밸리의 인공지능 학자</li>
+        <li>실리콘밸리의 AI 사상가</li>
+        <li>인공지능의 빅뱅을 예견한 미래학자</li>
+      </ul>
+    </div>
+    <div>
+      <div style="font-size:9pt; color:#8b6f2e; font-weight:700; letter-spacing:0.05em; margin-bottom:4px;">시그니처</div>
+      <ul style="margin:0; padding-left:18px;">
+        <li>10년 전 〈Humans Need Not Apply〉로 AI·노동 충격 예견</li>
+        <li>스탠퍼드 AI 윤리 강의 — 영상 비공개</li>
+        <li>실리콘밸리 4개 스타트업 공동 창업 경험</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="three-col-block">
+  <div class="label">Core Thesis · 핵심 주장 3줄</div>
+  <ol>
+    <li>AI는 새로운 지능이 아니라 <strong>자동화의 진보</strong>다. 마르크스가 말한 "노동을 자본으로 대체"하는 가장 강력한 도구. 기계는 사람이 아니다 — 인간 같은 지능에 도달하는 분명한 로드맵은 없다.</li>
+    <li><strong>AI 거품은 실재한다</strong> — 닷컴 버블과 같은 패턴. 회사들이 "우리 제품이 추론한다"고 주장하지만 그건 허구. 거품은 꺼진다. 그러나 기술 자체는 살아남고 실용적 응용처를 찾는다.</li>
+    <li><strong>진짜 문제는 부의 분배</strong>. 자유시장은 해결책이 아니다. 마르크스가 옳았다 — 자본과 노동의 투쟁에서 노동자가 진다. 정책과 사회적 목표가 단절됐고, 그걸 고쳐야 한다.</li>
+  </ol>
+</div>
+
+<div class="three-col-block">
+  <div class="label">Stance vs Other Guests · 다른 출연자와의 입장 차</div>
+  <ul>
+    <li><strong>Ethan Mollick</strong>(co-intelligence 낙관)과 결이 다름 — 카플란은 *"AI는 도구·자동화"* 프레임 단호. *"파트너"* 표현에 회의.</li>
+    <li><strong>Michael Littman</strong>(RL+LLM 결합)과는 <strong>진단은 같고 처방은 다름</strong> — 둘 다 LLM은 추론 못 한다는 입장. 단 리트먼은 *"강화학습 결합으로 길이 열린다"* / 카플란은 *"어떤 패러다임이든 인간 같은 지능 도달은 회의적"*.</li>
+    <li><strong>Martin Puchner</strong>(인문학·역사)와 결이 부분적으로 통함 — 둘 다 AI를 *기술 혁명의 긴 연속선*에서 봄. 단 카플란은 인문학자가 아닌 *기술자·정책 사상가* 입장에서 동일한 결론.</li>
+    <li><strong>Anna Lembke</strong>(중독·도파민)와는 영역 자체가 다름 — 카플란은 *경제·정책 차원*, 렘키는 *개인·심리 차원*. 다만 *"우리 제도가 사회 목표와 단절됐다"*는 카플란 주장과 *제도적 보호* 필요성에서 공명 가능.</li>
+    <li><strong>5인 중 카플란만의 차별점</strong> — ① <strong>AGI/특이점 회의가 가장 강하다</strong>. 머스크·커즈와일을 *마케팅*이라 본다. ② <strong>거품을 직설적으로 인정</strong>. ③ <strong>마르크스 인용</strong> — "자본 vs 노동에서 노동자가 진다"는 진보적 진단 + *"부자에게서 빼앗기 ❌, 인센티브 설계 ✅"* 자유주의적 해법.</li>
+  </ul>
+</div>
+
+<div class="three-col-block">
+  <div class="label">📌 인터뷰 중 사실관계 주의</div>
+  <ul>
+    <li>카플란 직함은 <strong>스탠퍼드대 정교수가 아님.</strong> 정확히는 <strong>CodeX (Stanford Center for Legal Informatics) Fellow + Computer Science Visiting Lecturer</strong>. 한국어 자막에서 "스탠퍼드대 교수" 표기는 관행상 가능하나, 영어로 호명할 때는 *"Fellow at CodeX, the Stanford Center for Legal Informatics"* 가 정확.</li>
+    <li>〈Humans Need Not Apply〉는 <strong>2015년</strong> 출간. 〈Generative AI: What Everyone Needs to Know〉는 <strong>2024년</strong> 출간 (한국어판: 〈제리 카플란 - 생성형 AI는 어떤 미래를 만드는가〉).</li>
+    <li>카플란의 책 〈Generative AI〉 3장에서 들어 비교한 역사적 선례는 <strong>바퀴 · 인쇄기 · 전구 · 페니실린</strong> + *"전기와 비슷하다 — 어디에나 존재하고 강력한 사회적 결과"*. 인터넷·자동화는 그가 직접 든 비유는 아님.</li>
+    <li>카플란이 책에서 든 미래 직업 사례 — <strong>경쟁 게이머 · 장인 · 퍼스널 쇼퍼 · 플로리스트 · 테니스 프로 · 파티 플래너</strong>. 발췌문에서 직접 거론.</li>
+  </ul>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== OPENING — 5 PHASE 정석 코스 ===== -->
+<!-- ============================================ -->
+<h2 class="section">Opening <span class="ko">5 Phase 정석 코스 · 5월 6일 (수) 오후 3시 샌프란시스코 자택 방문</span></h2>
+
+<!-- ===== PHASE 1 — Arrival & Welcome ===== -->
+<h3 class="subsection">① Phase 1 — Arrival &amp; Welcome <span class="ko">· 도착 &amp; 첫 인사</span></h3>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">1-1)</span> 첫인사 + 본인 소개</div>
+  <div class="stage-desc">[ 카플란 자택 도착. 세희가 먼저 다가가 인사. ]</div>
+  <div class="en">Professor Kaplan — hello! I'm Sehee Yang, producer at YTN. It's such a pleasure to finally meet you in person.</div>
+  <div class="ko">한국어 — 카플란 교수님, 안녕하세요. YTN 피디 양세희다. 직접 뵙게 되어 정말 반갑다.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">1-2)</span> 시간 감사 (커스터마이징 — 자택 방문)</div>
+  <div class="en">Thank you so much for opening up your home to us today. We really appreciate you taking the time — it means a lot.</div>
+  <div class="ko">한국어 — 오늘 자택까지 열어주셔서 정말 감사하다. 시간 내주신 것 진심으로 감사드린다.</div>
+  <div class="note">"opening up your home" — 자택 방문에 대한 즉각적 감사. 본인이 가장 따뜻하게 받을 디테일.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">1-3)</span> 팀 소개</div>
+  <div class="en">Let me introduce our team — this is [Co-Producer name], my co-producer, and [Director name], our director and coordinator. Honestly, this trip wouldn't have happened without them.</div>
+  <div class="ko">한국어 — 저희 팀을 소개한다. 이쪽은 공동 제작자 [_____] 피디, 그리고 이쪽은 [_____] 감독 — 솔직히 두 분 없었으면 이 출장 자체가 성사 안 됐을 거다.</div>
+  <div class="note">현장에서 이름은 그때그때 채워 넣을 것. 호칭은 영어로는 first name, 한국어로는 직책+이름.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">1-4)</span> 공간에 대한 짧은 코멘트</div>
+  <div class="en">What a beautiful home — there's something wonderful about having this conversation here.</div>
+  <div class="ko">한국어 — 정말 멋진 집이다. 이런 공간에서 이런 대화를 나누게 된 게 참 좋다.</div>
+  <div class="note">짧고 진심 어린 한 마디. 길게 말하지 않음. 자택 방문이라 *"home"* 표현이 자연스럽고 따뜻함.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">1-5)</span> 짧은 존경 표현 (커스터마이징 — 카플란 캐릭터)</div>
+  <div class="en">I have to say — reading your books, especially <em>Humans Need Not Apply</em>, was actually what shaped how I started thinking about AI ten years ago. So this conversation feels like a real privilege.</div>
+  <div class="ko">한국어 — 한 가지 말씀드리고 싶다 — 〈Humans Need Not Apply〉를 읽은 게 실은 10년 전 제가 AI에 대해 생각하기 시작한 출발점이었다. 그래서 오늘 이 대화가 정말 영광스럽게 느껴진다.</div>
+  <div class="note">팬심 약하게. 책 한 권만 짚어 *"내 사고의 출발점"* 으로 인정. 카플란이 가장 좋아할 종류의 인정 — 본인이 *예언자처럼 일찍 말한 사람*이라는 점을 기억해 주는 것.</div>
+</div>
+
+<!-- ===== PHASE 2 — Setup ===== -->
+<h3 class="subsection">② Phase 2 — Setup <span class="ko">· 촬영 셋업 &amp; 호칭 확인</span></h3>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">2-1)</span> 촬영 장소 물어보기</div>
+  <div class="en">Where would be the most comfortable place for us to film? We're completely flexible — wherever feels natural to you.</div>
+  <div class="ko">한국어 — 어디서 촬영하면 가장 편하실까? 저희는 완전히 유연하게 맞출 수 있다 — 교수님께 자연스러운 공간이면 어디든 좋다.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">2-2)</span> 음료를 받았을 때 (먼저 권하지 말 것)</div>
+  <div class="stage-desc">[ 우리가 방문자라 먼저 음료 얘기 X. 만약 그가 권하면: ]</div>
+  <div class="en">Oh, thank you so much. That's very kind.</div>
+  <div class="ko">한국어 — 아, 감사하다. 정말 친절하시다.</div>
+  <div class="note">⚠️ 우리가 찾아간 입장이라 먼저 음료 얘기 꺼내지 말 것. 받으면 짧고 진심으로 감사 표현만.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">2-3)</span> 호칭 확인</div>
+  <div class="en">By the way — how should I address you? Professor Kaplan, or would you prefer Jerry?</div>
+  <div class="ko">한국어 — 그런데 어떻게 불러드리면 좋을까? 카플란 교수님이라고 할까, 아니면 제리라고 불러드릴까?</div>
+  <div class="note">"Call me Jerry" 답이 오면 → "Thank you, Jerry. Then please, just call me Sehee."</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">2-4)</span> 비하인드 촬영 양해</div>
+  <div class="en">Do you mind if we keep the cameras rolling while we set up? We're just capturing some behind-the-scenes footage.</div>
+  <div class="ko">한국어 — 세팅하는 동안 카메라 계속 돌려도 괜찮으실까? 비하인드 장면 좀 담으려고.</div>
+  <div class="note">자연스러운 표정 컷이 인서트로 가장 좋은 그림. 미리 양해 받아둘 것.</div>
+</div>
+
+<!-- ===== PHASE 3 — Pre-Interview Talk ===== -->
+<h3 class="subsection">③ Phase 3 — Pre-Interview Talk <span class="ko">· 프로그램 소개 + 셋업 30분 대기</span></h3>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">3-1)</span> 프로그램 간단 소개</div>
+  <div class="en">While we set up — I'd love to give you a quick overview of our program. It'll take about a minute. Is that alright?</div>
+  <div class="ko">한국어 — 셋업하는 동안 저희 프로그램에 대해 잠깐 말씀드려도 될까? 1분 정도면 된다.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">3-2)</span> 짧은 프로그램 설명 (캐주얼 버전)</div>
+  <div class="en">〈The Prompt〉 is a 10-part documentary series asking how we should live in the age of AI. Instead of going to executives, we're meeting thinkers and scholars around the world. The full version I'll do on camera once we're rolling — but that's the basic idea.</div>
+  <div class="ko">한국어 — 〈더 프롬프트〉는 10부작 다큐 시리즈로, AI 시대에 어떻게 살아야 하는지를 묻는 프로젝트다. 기업 임원이 아니라 전 세계 학자·사상가들을 직접 만나고 있다. 본격 녹화 시작하면 풀버전 다시 말씀드리겠다.</div>
+</div>
+
+<!-- 그가 할 법한 Q&A 표 -->
+<div class="three-col-block">
+  <div class="label">📋 그가 할 법한 질문들 — 예상 Q&amp;A 표</div>
+  <table style="width:100%; border-collapse:collapse; margin-top:6px; font-size:9pt;">
+    <thead>
+      <tr style="background:#1a1a1a; color:#fff;">
+        <th style="padding:6px; text-align:left; width:18%;">Category</th>
+        <th style="padding:6px; text-align:left;">Question he may ask</th>
+        <th style="padding:6px; text-align:left; width:34%;">Short answer / Note</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="background:#f5f1e8;"><td colspan="3" style="padding:5px 8px; font-weight:700;">📺 Program-related</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">Length</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"How long is each episode?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">Around 45–50 minutes per episode.</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">Subtitles</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"Will it be subtitled in English as well?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">Yes — Korean broadcast with English subtitles for international distribution.</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">Distribution</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"Is it broadcast only, or will it stream online?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">Both — on YTN and also on our digital platforms.</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">Audience size</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"How large is YTN's audience?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">Korea's leading 24-hour news network — nationwide reach, plus CNN affiliate partnership globally.</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">Target viewer</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"Who's your target audience exactly?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">Thoughtful leaders and decision-makers in Korea — people curious about global issues and new ideas.</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">Air date</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"When does my episode air?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">Your episode is in the first half — airing around June or July this year.</td></tr>
+
+      <tr style="background:#f5f1e8;"><td colspan="3" style="padding:5px 8px; font-weight:700;">🎙 Other Guests</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">Lineup</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"Who else are you featuring in the series?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">Ethan Mollick, Michael Littman, Martin Puchner, Anna Lembke — across business, AI, humanities, psychiatry.</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">Mollick</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"Have you talked to Ethan Mollick yet?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">We're filming with him later this trip. We're in the US for about a week.</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">Angle</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"And what's your angle with me, exactly?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">Three pillars — AI as automation, the bubble vs the real technology, and your policy thinking on wealth distribution.</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">Industry</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"Are you talking to anyone from industry — OpenAI, Google?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">We deliberately chose thinkers over executives — we wanted perspective, not product positioning.</td></tr>
+
+      <tr style="background:#f5f1e8;"><td colspan="3" style="padding:5px 8px; font-weight:700;">🎯 About You (Kaplan) today</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">Duration</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"How long do you think we'll need today?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">About 90 minutes for the interview itself, plus ~30 minutes of setup beforehand.</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">Sensitive areas</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"Anything you'd like me to focus on or avoid?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">Please speak freely — nothing off limits. If anything feels uncomfortable, just let us know and we'll adjust.</td></tr>
+
+      <tr style="background:#f5f1e8;"><td colspan="3" style="padding:5px 8px; font-weight:700;">🇰🇷 About Korea</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">AI discourse</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"What's the AI conversation like in Korea right now?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">Very active — but polarized. Strong industrial investment, but also deep anxiety about jobs and education.</td></tr>
+      <tr><td style="padding:5px 8px; border:1px solid #d0d0d0; font-style:italic; color:#555;">Public interest</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">"Is there a lot of public interest in AI in Korea?"</td><td style="padding:5px 8px; border:1px solid #d0d0d0;">Enormous. AI and education reform are daily front-page topics. That's exactly why <em>The Prompt</em> exists.</td></tr>
+    </tbody>
+  </table>
+  <div style="font-size:9pt; color:#666; margin-top:8px; padding:6px 10px; background:#fff; border-left:2px solid #5a7a9a; font-style:italic;">💡 외우지 말고 훑어두는 용도. 실제로는 2-3개 질문만 받을 거고 나머지는 자연스럽게 대화로 풀리면 됨. 각 답변은 짧게 한 줄로 주고 상대 반응 기다리기.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">3-3)</span> 셋업 완료 대기 요청 (~30분)</div>
+  <div class="en">Our setup will take about 30 minutes. Please feel free to relax — when we're ready, I'll let you know.</div>
+  <div class="ko">한국어 — 셋업에 약 30분 정도 걸릴 것 같다. 편하게 계시라 — 준비되면 제가 알려드리겠다.</div>
+</div>
+
+<!-- ===== PHASE 4 — 셋업 완료 & 인터뷰 시작 ===== -->
+<h3 class="subsection">④ Phase 4 — 셋업 완료 &amp; 인터뷰 시작 <span class="ko">· 본격 녹화 시작 멘트</span></h3>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">4-1)</span> 셋업 완료 알림 &amp; 시작 선언</div>
+  <div class="en">We're all set now — thank you so much for waiting.</div>
+  <div class="ko">한국어 — 이제 다 준비됐다 — 기다려주셔서 감사하다.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">4-2)</span> 본격 녹화 진입 멘트</div>
+  <div class="en">Before we officially begin — I gave you a brief introduction earlier, but now that we're rolling for real, I'd like to introduce the program again for our viewers as well. So let's start with that.</div>
+  <div class="ko">한국어 — 시작하기 전에 — 아까 간단히 소개드리긴 했지만, 지금부터 본격적인 녹화 들어가겠다. 시청자에게도 설명하기 위해, 다시 한번 프로그램 소개로 시작하겠다.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">4-3)</span> 질문 안내 — 본 질문 전</div>
+  <div class="en">We have around ten questions today — feel free to take three to four minutes on each. There's no rush.</div>
+  <div class="ko">한국어 — 오늘 질문은 총 10개 내외다. 하나당 3-4분 정도 편하게 말씀해주셔도 된다. 천천히 하셔도 좋다.</div>
+  <div class="note">→ 다음 섹션: Pre-Interview Briefing 영문 풀버전 낭독으로 자연스럽게 연결.</div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== PRE-INTERVIEW BRIEFING (FULL) ===== -->
+<!-- ============================================ -->
+<h2 class="section">Pre-Interview Briefing <span class="ko">기획의도 영문 브리핑 (풀버전)</span></h2>
+
+<div class="briefing-box">
+  <div class="label">📍 SCRIPT — 본격 녹화 진입 시 낭독</div>
+  <div class="stage">[ 카메라 본격 돌아가는 시점. PD가 카메라 앞에서 또박또박. ]</div>
+
+  <div class="brief-line">
+    <div class="en">"We're all set now — thank you so much for waiting."</div>
+    <div class="ko">이제 다 준비됐어요 — 기다려주셔서 감사해요.</div>
+  </div>
+
+  <div class="brief-line">
+    <div class="en">"Before we officially begin — I gave you a brief introduction earlier, but now that we're rolling for real, I'd like to introduce the program again for our viewers as well. So let's start with that."</div>
+    <div class="ko">아까 간단히 소개드리긴 했지만, 지금부터 본격적인 녹화 들어가겠습니다. 시청자에게도 설명하기 위해, 다시 한번 프로그램 소개로 시작하겠습니다.</div>
+  </div>
+
+  <div class="brief-line">
+    <div class="en">"Hello, I'm Sehee Yang, producer of YTN's The Prompt."</div>
+    <div class="ko">안녕하세요. YTN 〈더 프롬프트〉의 제작진 양세희 PD입니다.</div>
+  </div>
+
+  <div class="brief-line">
+    <div class="en">"A new wave has begun. People say the 'singularity' is near — the moment AI surpasses human intelligence. But what will that future actually look like?"</div>
+    <div class="ko">AI라는 새로운 물결이 시작됐습니다. '특이점' — 인공지능이 인간의 지능을 초월하는 시점이 곧 온다고들 하는데, 과연 그 미래는 어떨까요.</div>
+  </div>
+
+  <div class="brief-line">
+    <div class="en">"Who benefits from the changes AI brings — socially, economically, culturally? If the economy grows, will the wealth be shared fairly? Will my job survive? What future will my children live in? We are living in an age full of question marks."</div>
+    <div class="ko">AI 시대의 사회적, 경제적, 문화적 변화들은 누구를 위한 것인가? 경제가 성장한다면 부의 분배는 공평할까? 나의 직업은 살아남을까? 나의 자녀는 어떤 미래를 살아가게 될까? 물음표가 가득한 시대를 통과 중입니다.</div>
+  </div>
+
+  <div class="brief-line">
+    <div class="en">"That's why YTN created The Prompt — to ask how we should live in the age of AI, and what the future of humanity will look like."</div>
+    <div class="ko">그래서 YTN은 〈더 프롬프트〉를 통해 AI 시대에 어떻게 살아야 하는지, 그리고 인류의 미래가 어떤 모습일지를 묻고자 합니다.</div>
+  </div>
+
+  <div class="brief-line">
+    <div class="en">"The word 'Prompt' here is not just a command we give to AI. There's a difference between an answer that just retrieves information, and a real answer — one that includes process, and future."</div>
+    <div class="ko">여기서 '프롬프트'는 AI에게 답을 요구하는 명령어가 아닙니다. '정보 취합의 답'과 '과정과 미래를 포함한 진짜 해답' 사이에는 차이가 있습니다.</div>
+  </div>
+
+  <div class="brief-line">
+    <div class="en">"The war between the US and Iran, the economic downturn, conflict, anxiety — the whole world is facing these together. And what matters is not how these events end — but the process itself."</div>
+    <div class="ko">미국과 이란의 전쟁, 경제 불황, 갈등과 불안 — 이것들은 전 세계가 함께 겪는 일들이고, 중요한 건 그 사건의 끝이 아니라 과정 그 자체입니다.</div>
+  </div>
+
+  <div class="brief-line">
+    <div class="en">"That's why we're meeting leading thinkers from around the world — to find human answers, from a human perspective, to one question: how should we face this new era?"</div>
+    <div class="ko">그래서 저희는 전 세계의 지성들을 직접 만나고 있습니다 — 인간의 관점에서, 인간적인 답을 찾기 위해서요. "우리는 이 새로운 시대를 어떻게 마주해야 하는가?"</div>
+  </div>
+
+  <div class="brief-line">
+    <div class="en">"The Prompt is made for thoughtful leaders — people who care about global issues and new ideas. And it is truly an honor to have you with us today, Professor Kaplan."</div>
+    <div class="ko">〈더 프롬프트〉는 글로벌 이슈와 새로운 아이디어에 관심 많은 '생각 있는 리더들'을 위한 프로그램입니다. 오늘 이렇게 모시게 되어, 정말 영광입니다, 카플란 교수님.</div>
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== Q&A OVERVIEW ===== -->
+<!-- ============================================ -->
+<h3 class="subsection">Q&amp;A Overview <span class="ko">· 전체 흐름 한눈에</span></h3>
+<table class="overview-table">
+  <thead>
+    <tr><th>Section</th><th>Theme</th><th class="center">Q수</th><th>비고</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>S1</td><td>Warm-Up — Welcoming the Age of AI</td><td class="center">4</td><td>짧고 가볍게. 표정 컷 확보. 도구·자동화·거품 첫 등장.</td></tr>
+    <tr><td>S2</td><td>The Golden Age of Humanity?</td><td class="center">3</td><td>역사적 비유 (바퀴·인쇄기·전구·페니실린·전기). Star Trek vs Terminator. 90→2% 농업 비유.</td></tr>
+    <tr><td>S3</td><td>The Future of Work and the Distribution of Wealth</td><td class="center">5</td><td>마르크스 인용. 자유시장 회의. 누진 법인세. 샌더스·OpenAI 정책. 책 회고.</td></tr>
+    <tr><td>S4</td><td>The Future of AI — When Will Real Intelligence Arrive?</td><td class="center">3</td><td>LLM 한계 · 르쿤 월드모델 · AI 거품과 빅테크 경제 논리.</td></tr>
+    <tr><td>S5</td><td>Does AI Need Philosophy and Ethics?</td><td class="center">2</td><td>인문학자 충원. 미·이란 AI 전쟁 (Operation Epic Fury). 책임의 사슬.</td></tr>
+    <tr><td>S6</td><td>Korea's Future as a Top-3 AI Power</td><td class="center">1</td><td>파운데이션 모델 vs 응용층. HBM·NPU·소버린 AI.</td></tr>
+    <tr><td>CQ</td><td>Common Questions (전 출연자 공통)</td><td class="center">4</td><td>Q1~Q4. 시간 여유만큼.</td></tr>
+  </tbody>
+</table>
+
+<!-- ============================================ -->
+<!-- ===== SECTION 1 — WARM-UP ===== -->
+<!-- ============================================ -->
+<h2 class="section">Section 1 · Warm-Up <span class="ko">Welcoming the Age of AI</span></h2>
+
+<div class="chapter-opener">
+  <div class="label">🎬 챕터 시작 영어 멘트</div>
+  <div class="en">Professor Kaplan, before we get into the big questions, I'd like to ask you a few quick ones. Short and easy — whatever comes to mind.</div>
+  <div class="ko">한국어 — 카플란 교수님, 본론 들어가기 전에 가볍게 몇 가지만 여쭤보고 싶다. 짧고 편하게 대답해 주시면 된다.</div>
+</div>
+
+<!-- Q1 -->
+<div class="qa-item">
+  <span class="qa-number">Q1</span>
+  <span class="qa-question-en">Professor Kaplan, do you welcome the age of AI?</span>
+  <div class="qa-question-ko">한국어 — 교수님은 AI 시대를 환영하시나?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="en-answer">"Yes, absolutely. It's an exciting time."</div>
+    <div class="ko-summary">환영한다. 흥미진진한 시기다. → 쿠션 질문. 한두 문장으로 짧게 받고 넘어가는 자리. 본격 프레임(자동화·도구·거품)은 Q2부터.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> yes · welcoming tone · short cushion
+  </div>
+</div>
+
+<!-- Q2 -->
+<div class="qa-item">
+  <span class="qa-number">Q2</span>
+  <span class="qa-question-en">Professor Kaplan, do you welcome the age of AI?</span>
+  <div class="qa-question-ko">한국어 — 교수님은 AI 시대를 환영하시나?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="en-answer">"Absolutely. But AI is best understood as an advance in automation — a powerful new tool — not some new kind of intelligence. There's also a real bubble around it right now."</div>
+    <div class="ko-summary">환영한다. 다만 AI는 새로운 지능이 등장한 게 아니라, 자동화가 한 단계 더 나아간 것이고 강력한 도구일 뿐이다. 그리고 지금 분명히 거품도 끼어 있다. → 카플란 핵심 프레임 두 개가 첫 답에서 동시에 깔림: ① AI = 자동화의 연장선·도구 / ② 거품은 실재한다. 이후 모든 답변(노동·LLM 한계·월드모델 회의)이 여기서 갈라져 나옴.</div>
+  </div>
+
+  <div class="qa-block quote">
+    <div class="label">인용 (Ocean State Media, 2025.08.13)</div>
+    <div class="quote-en">"What we've invented is a very valuable new technology that's really an advance in automation."</div>
+    <div class="quote-en" style="margin-top:6px;">"We're in the middle of another economic or technology bubble."</div>
+    <div class="quote-ko">우리가 발명한 것은 정말 가치 있는 신기술이고, 사실상 자동화의 진보다. / 우리는 지금 또 한 번의 경제·기술 거품 한가운데에 있다. → 도구 + 거품. 이 두 단어가 카플란을 이해하는 출발점.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> tool · advance in automation · bubble · not a new intelligence
+  </div>
+</div>
+
+<!-- Q3 -->
+<div class="qa-item">
+  <span class="qa-number">Q3</span>
+  <span class="qa-question-en">What AI tools do you use the most these days? And how much do you trust their judgment?</span>
+  <div class="qa-question-ko">한국어 — 요즘 가장 자주 쓰시는 AI 도구는? 그리고 AI의 판단을 얼마나 믿으시나?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="en-answer">"I've engaged in a lot of dialogue with these systems and learned a tremendous amount. But trust their judgment? Only in a limited way. These systems don't actually reason — it's simulated reasoning. Give Gemini two five-digit numbers to multiply and it'll make arithmetic errors. It can recite the rules of arithmetic, but it can't execute them."</div>
+    <div class="ko-summary">이 시스템들과 대화 많이 해봤고 정말 많이 배웠다. 하지만 판단 신뢰는 제한적. 시스템들은 추론하지 않는다 — 모의 추론일 뿐이다. 5자리 곱셈 오류 예시. 산수 규칙을 *읊을* 수는 있어도 *실행* 못 한다. → "어떤 도구를 쓰느냐"에 대한 직접 답변은 발췌문에 없음 — 현장에서 자유롭게 두면 됨. 핵심은 "신뢰는 제한적, 시뮬레이션이지 추론이 아니기 때문". 산수 예시가 가장 강력한 카플란식 비유.</div>
+  </div>
+
+  <div class="qa-block quote">
+    <div class="label">인용 (Ocean State Media, 2025.08.13)</div>
+    <div class="quote-en">"As crazy as it sounds, these systems don't reason; it's simulated reasoning."</div>
+    <div class="quote-en" style="margin-top:6px;">"If you take two five-digit numbers and give it to Google Gemini and say multiply those numbers, it will make arithmetic errors. It can spout the rules of arithmetic if you ask, but it cannot execute them."</div>
+    <div class="quote-ko">이상하게 들리겠지만, 이 시스템들은 추론하지 않는다. 모의 추론일 뿐이다. / 다섯 자리 숫자 두 개를 제미나이에게 곱하라고 시키면 산수 오류를 낸다. 규칙을 읊을 수는 있어도, 실행은 못한다.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> dialogue with AI · simulated reasoning · arithmetic errors · limited trust
+  </div>
+</div>
+
+<!-- Q3-1 -->
+<div class="qa-item">
+  <span class="qa-number">Q3-1</span>
+  <span class="qa-question-en">In your latest book, <em>Generative AI: What Everyone Needs to Know</em>, you actually included a page where ChatGPT-4 summarized your own chapter. How was that experience of working with AI?</span>
+  <div class="qa-question-ko">한국어 — 최근 책 〈제리 카플란 - 생성형 AI는 어떤 미래를 만드는가〉에서 본문 내용을 챗GPT-4가 요약해 준 페이지를 넣으셨다. AI를 활용한 작업은 어땠는지?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="ko-summary">자유 답변. 책 작업 당시 모델은 GPT-4. 카플란이 "AI와의 대화에서 많이 배웠다"고 한 발언과 연결될 가능성 큼.</div>
+  </div>
+
+  <div class="qa-block followup">
+    <div class="label">Follow-up</div>
+    <div class="fu-en">"If you redid that page today with the latest models, do you think the result would be different?"</div>
+    <div class="fu-ko">한국어 — 같은 작업을 지금 최신 모델로 다시 하신다면, 결과가 다를 것 같으신지?</div>
+    <div class="fu-expected">→ 의도: 2년 사이 모델 변화에 대한 그의 체감을 듣는 자리. Section 4(LLM 한계·거품)로 넘어가는 다리 역할 가능.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> GPT-4 · co-writing · model evolution
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== S1 → S2 TRANSITION ===== -->
+<!-- ============================================ -->
+<div class="transition">
+  <span class="label">Transition</span>
+  <span class="en">"Great. Those were the easy ones. Now I want to ask the questions our viewers really care about. We'll go through five big topics — whether AI brings humanity a new golden age, what happens to our jobs and to wealth, the real limits of today's LLMs, the ethics behind all this, and finally, what it means for Korea. Professor, Korean audiences have been waiting to hear your voice. Let's start with the biggest question."</span>
+  <div class="ko">가벼운 질문은 여기까지. 이제 시청자들이 정말 궁금해하는 질문들. 다섯 개 큰 주제 — AI가 인류에게 새로운 황금기를 가져올지, 일자리와 부는 어떻게 될지, 지금 LLM의 진짜 한계, 그 뒤의 윤리, 마지막으로 한국에 의미하는 바. 교수님, 한국 시청자들이 교수님 말씀을 정말 기다리고 있다. 가장 큰 질문부터.</div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== SECTION 2 — THE GOLDEN AGE? ===== -->
+<!-- ============================================ -->
+<h2 class="section">Section 2 · The Golden Age of Humanity? <span class="ko">AI 혁명으로 인류는 '황금기'를 맞게 될까?</span></h2>
+
+<!-- Q2 -->
+<div class="qa-item">
+  <span class="qa-number">Q2</span>
+  <span class="qa-question-en">Right now, our biggest fear is how much change this new wave of AI will bring. Is it possible to build AI — or AGI — that truly benefits all of humanity?</span>
+  <div class="qa-question-ko">한국어 — 지금 우리의 가장 큰 두려움은 AI라는 새로운 물결이 얼마나 많은 변화를 가져올까 하는 것이다. 인류 전체에 이익이 되는 AI, AGI의 개발이 가능한가?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="ko-summary">카플란은 "AGI" 프레임 자체를 회의함. "기계가 점점 똑똑해져서 곧 인간과 동등해진다"는 통념을 *complete nonsense*라고 부른 사람. 따라서 답변은 두 갈래로 나올 가능성: ① AGI라는 프레임은 잘못됐다 — 우리가 만든 건 새로운 지능이 아니라 강력한 자동화 도구. ② 하지만 그 도구가 인류 전체에 이익이 되느냐는 별개의 문제이고, 그건 기술이 아니라 <strong>정책</strong>의 문제다. 그의 책 핵심 주장 중 하나가 "경제·규제 정책이 사회적 목표와 단절됐고, 이걸 고쳐야 한다."</div>
+  </div>
+
+  <div class="qa-block quote">
+    <div class="label">인용 (Talks at Google, 2025.10.09)</div>
+    <div class="quote-en">"The common misconception about artificial intelligence is the framing that we're building these machines and we're making them more and more intelligent and pretty soon they're going to be equal to humans... I'm here to tell you this is complete nonsense."</div>
+    <div class="quote-en" style="margin-top:6px;">"Our economic and regulatory policies have become decoupled from our social goals. And we have to fix that."</div>
+    <div class="quote-ko">AI에 대한 흔한 오해는 우리가 점점 더 똑똑한 기계를 만들어서 곧 인간과 대등해진다는 프레임이다. 완전히 터무니없는 소리다. / 우리의 경제·규제 정책은 사회적 목표와 단절됐다. 그걸 고쳐야 한다. → AGI라는 단어 자체에 카플란이 발끈할 가능성 큼. 그게 오히려 좋은 그림. "AGI는 헛소리다, 진짜 문제는 따로 있다"는 답변이 Section 2 전체로 자연스럽게 풀려나감.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> AGI as misconception · not a new intelligence · policy not technology · benefit depends on distribution
+  </div>
+</div>
+
+<!-- Q2-1 -->
+<div class="qa-item">
+  <span class="qa-number">Q2-1</span>
+  <span class="qa-question-en">Could AI bring us another golden age — like the Renaissance? You often look at history to read the future. What do past technological revolutions tell us about this one?</span>
+  <div class="qa-question-ko">한국어 — AI가 우리에게 르네상스 같은 또 한 번의 황금기를 가져올 수 있을까? 교수님은 역사를 통해 미래를 보시는 분이다. 과거 기술 혁명들은 지금 이 혁명에 대해 뭐라고 말해주나?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="en-answer">"To gauge the potential of generative AI, the historical precedents I'd point to are the wheel, the printing press, the light bulb, and penicillin. But generative AI will likely have an even bigger impact. It's most like electricity — ubiquitous, with powerful social consequences. Our future is very bright. It's more <em>Star Trek</em> than <em>Terminator</em>. But the transition will be protracted and brutal unless we pay attention to the right issues — especially how the wealth gets distributed."</div>
+    <div class="ko-summary">방향성: 책 3장의 4가지 선례(바퀴·인쇄기·전구·페니실린) + "전기와 비슷하다" 비유가 핵심. 4개 다 풀지 않고 한두 개만 짚어도 OK. <em>Star Trek vs Terminator</em>는 헤드라인용 사운드바이트. "protracted and brutal" 단서가 붙어야 조건부 낙관론자 그림 완성.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> wheel · printing press · light bulb · penicillin · like electricity · Star Trek not Terminator · protracted but bright
+  </div>
+</div>
+
+<!-- Q2-2 -->
+<div class="qa-item">
+  <span class="qa-number">Q2-2</span>
+  <span class="qa-question-en">AI is moving so fast — even just comparing this week's news to last month's, the gap is huge. Way faster than past automation, way faster than the internet. Across work, identity, quality of life — can we really adapt to this?</span>
+  <div class="qa-question-ko">한국어 — AI 성장 속도는 상상을 초월한다. 이번 주 뉴스와 지난달 뉴스의 격차도 크게 느껴진다. 자동화 시대, 인터넷 시대보다 훨씬 빠르다. 노동·인격·삶의 질, 모든 면에서 우리는 잘 적응할 수 있을까?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="en-answer">"Yes, we can adapt — history tells us that. Two hundred years ago, more than 90% of Americans worked in agriculture. Today, less than 2% feeds everyone. We adapted. But AI will accelerate the normal cycle of job creation and destruction, so the next decade or two will be a critical window. The real challenge isn't whether humans can adapt — it's whether our institutions can. We need new ways to retrain displaced workers, and our vocational training system today is really messed up."</div>
+    <div class="ko-summary">방향성: 카플란은 "적응 가능하다" 입장. 근거는 역사. 200년 전 미국 인구 90%가 농업, 지금은 2% 미만 — 우리는 그동안 적응해왔다. 다만 AI는 기존 자동화 사이클을 *가속*시키므로 전환기가 짧고 격렬할 것. 핵심 단서: 적응은 자동으로 되는 게 아니라 *재교육과 정책*이 받쳐줘야 가능.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> yes we adapt · 90% to 2% farmers · accelerated cycle · retraining · vocational training broken · institutions must adapt too
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== S2 → S3 TRANSITION ===== -->
+<!-- ============================================ -->
+<div class="transition">
+  <span class="label">Transition</span>
+  <span class="en">"Now, work and wealth. You've spent years on this question — what AI does to our jobs, and to who gets rich from it. This is what our viewers worry about most."</span>
+  <div class="ko">이제 노동과 부에 대해. 교수님이 오랫동안 연구해 오신 영역 — AI가 우리의 일자리를, 그리고 누가 부를 가져가는지를 어떻게 바꾸는가. 시청자들이 가장 걱정하는 부분이다.</div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== SECTION 3 — WORK & WEALTH ===== -->
+<!-- ============================================ -->
+<h2 class="section">Section 3 · The Future of Work and the Distribution of Wealth <span class="ko">AI 시대, 노동의 미래와 부의 공평한 분배</span></h2>
+
+<!-- Q3 -->
+<div class="qa-item">
+  <span class="qa-number">Q3</span>
+  <span class="qa-question-en">Like the Industrial Revolution, AI will erase some jobs and create new ones. Many people now say AI will start with white-collar work, and only creative jobs will survive. What's your view? Will we see massive unemployment? And what does history tell us about how the future of work will really change?</span>
+  <div class="qa-question-ko">한국어 — 산업혁명 때처럼, AI 시대에도 많은 직업이 사라지고 새로 생겨날 거다. 화이트칼라부터 AI로 대체되기 시작해서 결국 창의적인 직업만 살아남는다는 의견이 많다. 교수님은 어떻게 보시나? 대량 실업이 올까? 역사 속 기술 혁명들이 노동의 미래에 대해 무엇을 말해주나?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="en-answer">"Machines and computers don't perform jobs. They automate tasks. So new technologies hollow out and change jobs — they don't simply replace them. If your job involves a narrow, well-defined set of duties, your employment is at risk. But if you have broader responsibilities, or if your job requires a human touch — sympathy, companionship, personal service — you don't have much to worry about. The idea that only creative jobs survive is wrong. I see no reason why we can't be a society of competitive gamers, artisans, personal shoppers, flower arrangers, tennis pros, and party planners. And many things that don't even exist yet."</div>
+    <div class="ko-summary">방향성: 카플란은 "창의적 직업만 살아남는다"는 통념을 거부. 안전·위험 가르는 기준은 블루칼라/화이트칼라가 아니라 <em>직무의 성격</em> — 좁고 잘 정의된 단일 작업은 위험, 책임이 넓거나 human touch가 필요한 일은 안전. 핵심 프레임: <em>기계는 직업이 아니라 작업을 자동화한다.</em> 미래 직업 예시 — 게이머·장인·플로리스트·테니스 프로·파티 플래너.</div>
+  </div>
+
+  <div class="qa-block quote">
+    <div class="label">인용 (Talks at Google, 2025.10.09)</div>
+    <div class="quote-en">"On the blue collar side, lots of workers lay bricks, paint houses, mow lawns, drive cars, load trucks, pack boxes... many of these intellectual and physical tasks require straightforward logic or simple hand-eye coordination. The new technologies are poised to automate these tasks, not to replace the jobs."</div>
+    <div class="quote-ko">블루칼라 영역에서도 벽돌 쌓기, 페인트칠, 잔디 깎기, 운전, 트럭 적재, 상자 포장 같은 일이 많다. 이런 지적·신체적 작업의 상당수는 단순 논리나 손-눈 협응으로 충분하다. 새로운 기술은 이런 *작업*들을 자동화하지만, *직업*을 통째로 대체하는 건 아니다.</div>
+  </div>
+
+  <div class="qa-block followup">
+    <div class="label">Follow-up 1</div>
+    <div class="fu-en">"So you're saying blue-collar workers might actually survive better than white-collar?"</div>
+    <div class="fu-ko">한국어 — 오히려 화이트칼라보다 블루칼라가 더 살아남을 확률이 높다는 말씀인가?</div>
+    <div class="fu-expected">→ 의도: 카플란의 프레임("좁고 정의된 단일 작업이 위험")으로 따지면 *반복적 화이트칼라 사무직*이 *복합적 블루칼라 현장직*보다 위험할 수 있음. 이 모순적 결론을 본인이 어떻게 정리하는지 듣는 자리.</div>
+  </div>
+
+  <div class="qa-block followup">
+    <div class="label">Follow-up 2</div>
+    <div class="fu-en">"Take self-driving cars. You've said you wouldn't become a professional driver today. But what about the millions of people already driving for a living? Long-term they'll adapt — but what happens to them in the meantime?"</div>
+    <div class="fu-ko">한국어 — 자율주행차 예를 들어보자. 교수님은 지금 운전기사가 되지는 않을 거라고 하셨다. 그런데 이미 운전으로 먹고사는 수백만 명은 어떻게 되나? 장기적으론 적응한다고 치고 — 그 사이에 그들은?</div>
+    <div class="fu-expected">→ 의도: 카플란이 즐겨 쓰는 *eventually* 프레임을 정면으로 찌름. "장기 낙관"으로 회피하기 어렵게 *지금 이 사람들*에 대해 묻는 자리. 재교육 시스템 비판 + 직업 모기지 같은 정책 제안이 나올 가능성 — 그게 Q3-2(부의 분배)로 자연스럽게 연결.<br><br>
+    <em>참고 인용 (Talks at Google, 2025.10.09):</em><br>
+    "I would not become a professional driver today — that's a task that will be automated in the next 10 or 20 years."<br>
+    "Historically, the resulting increase in wealth has eventually generated new kinds of jobs. I see no reason that pattern is not going to continue — but the keyword there is <em>eventually</em>."<br>
+    "Our vocational training system is really messed up. The skills that people learn are disconnected from the needs of the employers in the marketplace."
+    </div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> tasks not jobs · narrow duties at risk · human touch safe · blue-collar vs white-collar reframe · self-driving displacement · <em>eventually</em> gap · vocational training broken · gamers · artisans · flower arrangers
+  </div>
+</div>
+
+<!-- Q3-1 -->
+<div class="qa-item">
+  <span class="qa-number">Q3-1</span>
+  <span class="qa-question-en">Work isn't just a way to earn money. It gives us self-realization, identity, meaning. The value work brings is more than just income. As AI takes over more tasks, how do we replace what work gives us?</span>
+  <div class="qa-question-ko">한국어 — 노동은 단순히 경제만을 위한 수단이 아니다. 자아실현, 정체성, 의미 — 일이 우리에게 주는 가치는 돈 이상이다. AI가 더 많은 작업을 가져갈수록, 일이 우리에게 주는 그 가치로움은 어떻게 대체할 수 있을까?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="en-answer">"Honestly, I think the framing 'work gives us meaning' is partly a 19th and 20th century idea — born when most people had to work 60 to 80 hours a week just to survive. If a person from 1800 could see us today, they'd think we'd gone crazy for working this much. As AI takes over routine tasks, people won't lose meaning — they'll find it in different things. I see no reason why we can't be a society of competitive gamers, artisans, personal shoppers, flower arrangers, tennis pros, and party planners. New kinds of meaningful activities will emerge that we can't even imagine yet."</div>
+    <div class="ko-summary">방향성: 카플란은 이 질문의 *전제*를 약간 비껴갈 가능성. "노동의 의미를 대체해야 한다"는 프레임이 아니라, <strong>"노동이 줄어든 자리에 새로운 인간적 활동이 들어온다"</strong>는 프레임으로 답할 가능성. 1800년대 사람이 지금 우리를 보면 "왜 그렇게 많이 일하느냐"고 의아해할 거라는 비유. 이 질문은 카플란에게 *직접 답을 받는 것*보다 *그의 노동관을 드러내게 하는 자리*. 한국 시청자는 노동에서 의미를 찾는 문화가 강한데, 카플란은 그 전제를 가볍게 넘기는 미국 실리콘밸리식 프레임 — 이 간극이 본 다큐의 좋은 재료.</div>
+  </div>
+
+  <div class="qa-block quote">
+    <div class="label">인용 (Talks at Google, 2025.10.09)</div>
+    <div class="quote-en">"If a person from 1800 could see us today, they'd think we'd all gone nuts. Why not work a few hours a week and live a life of leisure?"</div>
+    <div class="quote-ko">1800년대 사람이 지금 우리를 보면 미쳤다고 생각할 거다. 왜 일주일에 몇 시간만 일하고 여유롭게 살지 않느냐고.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> meaning reframe · 19th-century work myth · 1800 person view · new activities · gamers · artisans · flower arrangers · Korea identity gap
+  </div>
+</div>
+
+<!-- Q3-2 -->
+<div class="qa-item">
+  <span class="qa-number">Q3-2</span>
+  <span class="qa-question-en">If the economy keeps growing even with less labor, how should we distribute that wealth? Many worry AI will deepen inequality. With this new wave, can we actually build a fair future?</span>
+  <div class="qa-question-ko">한국어 — 적은 노동에도 경제가 성장한다면, 그 부의 분배는 어떻게 할 것인가? AI로 인한 경제적 불평등 우려가 많다. 새 물결에 맞춰 공평한 미래를 만들 수 있을까?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="en-answer">"Automation makes a society richer — but there are serious questions about whose pockets get filled. The benefits of automation naturally accrue to those who can invest in the new systems. The free market won't fix this on its own — our economy isn't really unfettered capitalism anyway. The good news? The economy doubles about every 40 years. So 40 years from now, there will literally be twice as much wealth to go around. We don't have to take from the rich and give to the poor. We need to provide incentives for businesses to benefit larger swaths of society. One example: make corporate taxes progressive based on how widely distributed a company's equity is. The real problem is that our economic and regulatory policies have become decoupled from our social goals. We have to fix that."</div>
+    <div class="ko-summary">방향성: 이 영역은 카플란이 가장 강하게 발언하는 자리. 자유시장 자동분배 신화 거부. <em>마르크스가 옳았다 — 자본과 노동의 투쟁에서 노동자가 진다.</em> 그러나 *부자에게서 빼앗는 것*이 아니라, <em>경제 자체가 40년마다 두 배가 되는 성장</em>을 더 넓게 분배되도록 인센티브 설계. 구체 제안 — <strong>주주 기반 따라 누진 법인세</strong> (마이크로소프트 vs 비상장 기업 벡텔 비교).</div>
+  </div>
+
+  <div class="qa-block quote">
+    <div class="label">인용 (Talks at Google, 2025.10.09)</div>
+    <div class="quote-en">"The economy doubles about every 40 years. 40 years from now, there's literally going to be twice as much wealth to go around."</div>
+    <div class="quote-en" style="margin-top:6px;">"Our economic and regulatory policies have become decoupled from our social goals. We have to fix that."</div>
+    <div class="quote-ko">경제는 약 40년마다 두 배가 된다. 40년 후엔 나눌 부가 말 그대로 두 배가 된다. / 경제·규제 정책이 사회적 목표와 단절됐다. 그것을 고쳐야 한다.</div>
+  </div>
+
+  <div class="qa-block followup">
+    <div class="label">Follow-up (그가 마르크스 직접 안 꺼내면)</div>
+    <div class="fu-en">"You often quote Marx — that the struggle between capital and labor is a losing fight for workers. Is that still true today? Maybe even more true?"</div>
+    <div class="fu-ko">한국어 — 교수님이 자주 인용하시는 마르크스의 말 — 자본과 노동의 투쟁은 노동자에게 질 수밖에 없는 싸움이다. 지금도 여전히 그런가? 어쩌면 더?</div>
+    <div class="fu-expected">→ 의도: 카플란이 첫 답에서 마르크스 안 꺼내고 부드럽게 넘어가면 PD가 직접 던져 강한 발언 끌어냄. 사운드바이트 확보용. 9년 간격으로 같은 표현 반복하는 그의 시그니처 발언.<br><br>
+    <em>참고 인용 (Talks at Google, 2025.10.09 / Humans Need Not Apply, 2016.07.07):</em><br>
+    "Karl Marx was right. The struggle between capital and labor is a losing proposition for workers."
+    </div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> capital vs labor · free market won't fix · economy doubles every 40 years · progressive corporate tax · equity distribution · Microsoft vs Bechtel · policy decoupled from social goals · Marx still right
+  </div>
+</div>
+
+<!-- Q3-3 -->
+<div class="qa-item">
+  <span class="qa-number">Q3-3</span>
+  <span class="qa-question-en">On that point — Bernie Sanders warned last October that AI could destroy nearly 100 million American jobs in a decade, and proposed a "robot tax" plus basic income for displaced workers. And just a month ago, OpenAI itself said wage taxes won't be enough to run a country in the AI era — they're calling for taxes on automated labor. What do you make of these proposals?</span>
+  <div class="qa-question-ko">한국어 — 그와 관련해 — 버니 샌더스가 지난 10월 AI로 10년 안에 미국 일자리 1억 개가 사라질 거라고 경고하면서 '로봇세'와 일자리를 잃은 노동자를 위한 기본소득을 제안했다. 그리고 불과 한 달 전 OpenAI도 AI 시대에는 노동소득세만으로 국가를 운영할 수 없다며 자동화 노동에 대한 과세를 검토해야 한다고 발표했다. 이 제안들에 대해 어떻게 보시나?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="ko-summary">방향성: 카플란이 가장 *흥미롭게 받을 자리.* 그는 본인이 누진 법인세를 직접 제안한 사람 — 따라서 샌더스·OpenAI의 *문제 진단*에는 동의 가능성. 그러나 *해법*은 다를 수 있음:
+    <ul>
+      <li><strong>샌더스 1억 개 숫자</strong> — 카플란은 *직업이 아니라 작업이 자동화된다*는 본인 프레임으로 봤을 때 이 숫자가 과장이라고 받을 가능성.</li>
+      <li><strong>로봇세 / 기계세</strong> — 카플란 본인이 책에서 *누진 법인세* 제안한 사람이라 큰 틀에서 동의. 단 *어떻게 정의·집행할지*가 문제.</li>
+      <li><strong>OpenAI 입장 변화</strong> — 정작 AI를 만드는 회사가 자동화세를 제안하는 아이러니. 그가 이걸 어떻게 읽는지 듣는 자리.</li>
+      <li><strong>UBI</strong> — 카플란은 발췌문에서 UBI 직접 거론 안 함. 일관된 입장은 *"부자에게서 빼앗는 게 아니라 인센티브 설계"*. UBI 자체 평가가 새 정보.</li>
+    </ul>
+    → "마르크스가 옳다"고 말한 사람이 *샌더스의 해법*에는 어떻게 반응하는지 — 좌파 대 실리콘밸리 자유주의자 사이의 그의 위치를 드러냄.</div>
+  </div>
+
+  <div class="qa-block quote">
+    <div class="label">참고 인용 (Talks at Google, 2025.10.09)</div>
+    <div class="quote-en">"We don't have to take from the rich and give to the poor. We need to provide incentives for entrepreneurs and businesses to find ways to benefit ever larger swaths of society."</div>
+    <div class="quote-ko">부자에게서 빼앗아 가난한 자에게 줄 필요는 없다. 기업가와 기업이 더 넓은 사회 계층에 혜택을 줄 방법을 찾도록 인센티브를 제공해야 한다. → 카플란 vs 샌더스의 철학적 차이가 드러나는 핵심 인용.</div>
+  </div>
+
+  <div class="qa-block followup" style="background:#fdf6e3; border-left-color:#a8915a;">
+    <div class="label" style="color:#8b6f2e;">📌 사실 검증 박스 (PD용)</div>
+    <div class="fu-ko" style="color:#444;">
+    • <strong>샌더스 1억 일자리 + 로봇세</strong> — 미 상원 HELP 위원회 보고서 〈The Big Tech Oligarchs' War Against Workers〉 / <strong>2025.10.06</strong> ✅<br>
+    • <strong>OpenAI 자동화 노동 과세 제안</strong> — 정책 보고서 〈Industrial Policy for the Intelligence Age〉 / <strong>2026.04.06</strong> (한국 보도일 4.9) ✅
+    </div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> Sanders 100M jobs · robot tax · basic income · OpenAI industrial policy · automated labor tax · incentives not redistribution · Marx vs Sanders · same problem different solution
+  </div>
+</div>
+
+<!-- Q3-4 -->
+<div class="qa-item">
+  <span class="qa-number">Q3-4</span>
+  <span class="qa-question-en">Ten years ago, you wrote <em>Humans Need Not Apply</em> — predicting the AI era. Looking back now, on wealth and work in the AI age — what did you get right? What did you get wrong? And what hasn't happened yet, but you think will, soon?</span>
+  <div class="qa-question-ko">한국어 — 10년 전 〈인간은 필요 없다〉에서 AI 시대를 예측하셨다. 'AI 시대의 부와 노동'에 대해 지금 보면 무엇이 맞았고, 무엇이 틀렸나? 그리고 아직 현실이 되진 않았지만 곧 현실이 될 거라 예상하시는 건?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="ko-summary">방향성: 카플란 본인이 *과장하던 사람이 아니었고*, 오히려 이번 생성형 AI 도약이 자신이 예측했던 것보다 *더 빠르고 크다*고 인정. 곧 올 것은 *센서 연결·멀티모달* — "지금은 유아용 풀장, 곧 바다로 뛰어든다."<br><br>
+    책 P.29~37의 3가지 (AI 변호사·AI 비서·아마추어-프로 간극)는 PD가 책 들고 직접 짚어주면 사례별로 채점할 가능성 큼.</div>
+  </div>
+
+  <div class="qa-block followup">
+    <div class="label">Follow-up</div>
+    <div class="fu-en">"Could you give us specific examples? Which fields or jobs are changing fastest — and which ones are slower than you expected?"</div>
+    <div class="fu-ko">한국어 — 구체적으로 예를 들어주실 수 있나? 어떤 분야나 직업이 가장 빠르게 변하고 있고, 어떤 건 예상보다 더디게 가고 있나?</div>
+    <div class="fu-expected">→ 의도: 추상적 답변으로 흘러갈 때 구체 사례 끌어내는 자리. 카플란이 자주 거론하는 영역 — 운전기사·법률·의료·번역 등 — 중 그가 *지금 시점에서* 어디를 빠르다/느리다 평가하는지 듣는 자리. 책 P.29~37 흐름과 자연스럽게 연결.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> not a hyper · most important invention · kiddie pool to ocean · sensors · multimodal next leap · field-by-field pace
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== S3 → S4 TRANSITION ===== -->
+<!-- ============================================ -->
+<div class="transition">
+  <span class="label">Transition</span>
+  <span class="en">"Now, the AI itself. What it really is, what it can't do yet — and when real intelligence might arrive, if ever."</span>
+  <div class="ko">이제 AI 자체에 대해. AI가 진짜 무엇이고, 아직 못 하는 게 무엇인지 — 그리고 진짜 지능은 언제 올지, 정말 오기는 할지.</div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== SECTION 4 — FUTURE AI / REAL INTELLIGENCE ===== -->
+<!-- ============================================ -->
+<h2 class="section">Section 4 · The Future of AI — When Will Real Intelligence Arrive? <span class="ko">미래의 AI! 진짜 '지능'을 갖춘 AI는 언제 등장할까?</span></h2>
+
+<!-- Q4-1 -->
+<div class="qa-item">
+  <span class="qa-number">Q4-1</span>
+  <span class="qa-question-en">Today's AI assistants — LLMs — have a basic limit: their knowledge stops at their release date. They're stuck in the past. But humans always wonder about the future. In your book, you mention this — ChatGPT-4 has no idea what ChatGPT-5.5 is. It doesn't even know its own future. So when do you think real intelligence will arrive?</span>
+  <div class="qa-question-ko">한국어 — 지금 우리가 쓰는 AI 비서들 — LLM에는 묘한 한계가 있다. 출시일에 지식이 멈춘다 — 과거에 갇힌 셈이다. 그런데 인간은 늘 미래를 궁금해한다. 교수님 책에도 나온다 — 챗GPT-4는 챗GPT-5.5가 뭔지 전혀 모른다. 자기 자신의 미래조차 모르는 거다. 그럼 진짜 지능을 갖춘 AI는 언제 등장할까?</div>
+
+  <div class="qa-block followup" style="background:#fdf6e3; border-left-color:#a8915a;">
+    <div class="label" style="color:#8b6f2e;">📚 PD 노트 — 이 질문의 전제와 카플란 입장</div>
+    <div class="fu-ko" style="color:#444;">
+    이 질문은 언뜻 "LLM의 시간적 한계"만 묻는 것 같지만, 사실 <strong>세 겹의 전제</strong>가 깔려 있음. 카플란은 그 중 두 개에 *동의*, 한 개에 *근본적으로 반대*. 인터뷰 중 그가 어디를 짚어 답하는지 듣는 게 핵심.<br><br>
+    <strong>전제 ① "LLM에는 한계가 있다" → ✅ 강하게 동의</strong><br>
+    그가 말하는 한계는 *지식 컷오프*보다 훨씬 근본적임. 추론하지 않는다(시뮬레이션). 순수 구문론적 시스템(단어 통계). 일반화 못 한다(틱택토 3×3은 풀어도 4×4는 무너진다). → 세희의 "지식 컷오프"는 *증상*. 그가 보는 진짜 한계는 더 깊음. 답을 그쪽으로 끌고 갈 가능성 큼.<br><br>
+    <strong>전제 ② "AI는 자기 미래를 모른다" → ✅ 사실 진술 차원에서 동의</strong><br>
+    그의 책에 나오는 예시. 다만 *"인간도 자기 미래를 모르는 건 마찬가지"* 식 철학적 반전 가능성.<br><br>
+    <strong>전제 ③ "진짜 지능을 갖춘 AI가 언젠가 등장한다" → ❌ 근본적 회의</strong><br>
+    그의 핵심 비틀기: *"우리가 지능이 필요하다고 생각했던 작업을 기계가 해낸다고 해서, 그 기계가 지능적인 건 아니다."* AGI 서사 자체를 마케팅 산물로 봄. → "진짜 지능은 언제?" 질문에 *"질문 자체가 잘못됐다"*고 받을 가능성 큼. <strong>유능함 ≠ 지능.</strong> 그가 기대하는 도약: 센서 연결 → 멀티모달. *"지금은 유아용 풀장, 곧 바다로."*<br><br>
+    <strong>PD 체크포인트:</strong>
+    <ul>
+      <li>"지식 컷오프"를 LLM 대표 한계로 받는가? → 그러면 평소보다 얕은 답. *"더 근본적인 한계는?"* follow-up 가능</li>
+      <li>"진짜 지능" 프레임을 그대로 받는가? → 보통 비틀음. 비틀면 그게 더 좋은 그림</li>
+      <li>"센서 연결 / 바다로 뛰어든다" 비유가 나오는가? → 강한 사운드바이트. 안 나오면 follow-up으로 끌어내기</li>
+    </ul>
+    </div>
+  </div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="en-answer">"These systems don't reason — it's simulated reasoning. They're purely syntactic systems — the fact they get anything right is a bit of a miracle. Will they ever reach real intelligence the way humans have? Honestly, I don't see a clear roadmap from here to there. Machines aren't people. What might change things is when these systems get hooked up to sensors and start gathering their own data — drawing conclusions without humans as intermediaries. Right now we're playing in the kiddie pool. We're about to jump into the ocean. But that's not the same as becoming human-like."</div>
+    <div class="ko-summary">방향성: 카플란이 가장 단호하게 답할 자리. 핵심 명제 — <strong>LLM은 추론하지 않는다, 시뮬레이션할 뿐</strong>. AGI / 진짜 지능 도래 시점에 대해서는 *완전한 회의*. *"기계가 점점 똑똑해져 곧 인간과 동등해진다"는 프레임 자체가 complete nonsense.* "유능함 ≠ 지능"이 그의 시그니처. 대신 그가 기대하는 도약은 *센서 연결·멀티모달 — 풀장에서 바다로*.</div>
+  </div>
+
+  <div class="qa-block quote">
+    <div class="label">인용 (Ocean State Media, 2025.08.13)</div>
+    <div class="quote-en">"These systems don't reason; it's simulated reasoning."</div>
+    <div class="quote-ko">이 시스템들은 추론하지 않는다. 모의 추론일 뿐이다.</div>
+  </div>
+
+  <div class="qa-block quote">
+    <div class="label">인용 (Talks at Google, 2025.10.09)</div>
+    <div class="quote-en">"There's simply no persuasive argument that they're on the same path to becoming generally intelligent, sentient beings."</div>
+    <div class="quote-ko">기계가 일반 지능을 가진 지각 있는 존재가 되는 길에 있다는 설득력 있는 논거는 전혀 없다.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> simulated reasoning · purely syntactic · no roadmap · machines aren't people · sensors next leap · LLM ≠ intelligence · capable ≠ intelligent · kiddie pool to ocean
+  </div>
+</div>
+
+<!-- Q4-2 -->
+<div class="qa-item">
+  <span class="qa-number">Q4-2</span>
+  <span class="qa-question-en">Recently, Yann LeCun made a bold statement — that LLMs will be obsolete in five years. He says LLMs only predict the next word — they can't really <em>observe, predict, or reason</em> about the world. So real AI needs a different paradigm — what he calls a "world model." You've also studied AI language deeply. What's your take on his diagnosis? And do you actually think a world model is possible?</span>
+  <div class="qa-question-ko">한국어 — 얼마 전, 얀 르쿤이 폭탄 발언을 했다 — LLM은 5년 안에 구식 기술이 될 거다. LLM은 단어의 연속을 예측할 뿐, 실제 세계를 *관찰·예측·추론*하지 못한다는 거다. 그래서 진짜 AI는 다른 패러다임 — 이른바 '월드 모델'이 필요하다고 했다. 교수님 역시 인공지능의 언어를 깊이 연구하셨다. 르쿤의 진단에 대해 어떻게 보시나? 그리고 월드 모델이 실제로 가능하다고 보시나?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="en-answer">"I largely agree with LeCun on the diagnosis. LLMs don't reason — they're purely syntactic, calculating word correlations. But here's where I'd push back even further: humans and machines don't learn the same way at all. You can show a computer a million images of cats to teach it what a cat is. Or you can point one out to a three-year-old. The fundamental difference doesn't go away just because we change architectures. The truth is, we don't even have a coherent theory of human intelligence. So when people promise a world model that thinks like us — they're really just blowing smoke. Lots of problems we thought required human intelligence actually don't. That's the real lesson, not that we're getting closer to building a mind."</div>
+    <div class="ko-summary">방향성: 카플란은 르쿤의 *진단*에 거의 동의 — LLM은 진짜 추론 못 한다는 입장. 갈라지는 건 *회의의 깊이*. 르쿤은 월드 모델로 도약 가능하다 보지만, 카플란은 한 층 더 회의적 — *"우리가 인간 지능이 뭔지도 모르면서 그걸 흉내 낸다고 말하는 것 자체가 허풍."* 신경망이라는 용어조차 *비행기 날개를 새에 빗댄 비유* 수준이라는 입장.</div>
+  </div>
+
+  <div class="qa-block followup" style="background:#fdf6e3; border-left-color:#a8915a;">
+    <div class="label" style="color:#8b6f2e;">📌 사실 검증 박스 (PD용)</div>
+    <div class="fu-ko" style="color:#444;">
+    • <strong>르쿤 "LLM 3~5년 내 구식 + 월드 모델" 최초 미디어 발언</strong> — Newsweek AI Impact, Marcus Weldon 인터뷰 / <strong>2025.09.05</strong> ✅<br>
+    • <strong>르쿤 "관찰·예측·추론" 결합 표현</strong> — 서울 AI 프론티어 심포지엄 (서울경제 김윤수 기자 보도) / <strong>2025.10.27</strong> ✅<br><br>
+    ⚠️ 한국 언론이 "5년 안에 끝난다"로 옮긴 게 일반적이지만, 르쿤 원 발언은 "3~5년 내 더 나은 패러다임 가능"에 가까움. 인터뷰 중 카플란이 *원 표현을 알고 있다면* 한국식 압축에 살짝 토 달 가능성. 미리 알고 가는 게 안전.
+    </div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> LeCun world model · observation·prediction·reasoning · LLM obsolete in 5 years · diagnosis agree · skepticism deeper · cats vs three-year-old · capable ≠ intelligent · no theory of intelligence
+  </div>
+</div>
+
+<!-- Q4-3 -->
+<div class="qa-item">
+  <span class="qa-number">Q4-3</span>
+  <span class="qa-question-en">LeCun also made a striking point — that today's AI is really just an economic story for the AI companies themselves, the big tech players. What's your take on that?</span>
+  <div class="qa-question-ko">한국어 — 르쿤이 또 충격적인 발언을 했다 — 현재의 AI는 'AI 개발사', 즉 빅테크만을 위한 경제 논리라는 지적이었다. 이에 대해 어떻게 보시나?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="ko-summary">방향성: 카플란이 가장 자주, 강하게 반복하는 입장. 그는 *AI 거품을 명시적으로 인정*하는 사람 — 인터넷 닷컴 버블과 같은 패턴이라는 진단. 막대한 투자를 끌기 위해 회사들이 *"우리 제품이 추론한다"*는 *허구*를 주장한다는 게 그의 직접 표현. 거품은 반드시 꺼진다 — 그러나 *기술 자체는 살아남고 실용적 응용처를 찾는다*는 균형 시각.</div>
+  </div>
+
+  <div class="qa-block quote">
+    <div class="label">참고 인용 (Ocean State Media, 2025.08.13)</div>
+    <div class="quote-en">"We're in the middle of another economic or technology bubble. In order to get these tens of billions of dollars, companies have to claim that their product is the best and that it can 'reason,' but the truth is that's complete fiction. Inevitably the bubble will deflate and crash, but this is also an extremely valuable technology and it's going to find a lot of very practical and productive applications."</div>
+    <div class="quote-ko">지금 우리는 또 다른 경제·기술 거품 한가운데에 있다. 수백억 달러를 유치하기 위해 회사들은 자기 제품이 최고이고 '추론'할 수 있다고 주장해야 한다. 진실은 그게 완전한 허구라는 거다. 거품은 필연적으로 꺼지고 무너진다. 그러나 동시에 이건 매우 가치 있는 기술이고, 많은 실용적·생산적 응용처를 찾을 것이다. → 카플란이 *거의 토씨 그대로* 자주 반복하는 시그니처 발언. 인터뷰에서 이 흐름이 그대로 나올 가능성 매우 큼. 핵심 사운드바이트 후보.</div>
+  </div>
+
+  <div class="qa-block followup">
+    <div class="label">Follow-up</div>
+    <div class="fu-en">"How strong is this bubble, really? And how should we prepare for it bursting?"</div>
+    <div class="fu-ko">한국어 — 이 거품이 얼마나 강력한가? 그리고 우리는 그게 꺼질 때를 어떻게 대비해야 하나?</div>
+    <div class="fu-expected">→ 의도: 카플란이 *시점 단언은 안 할 가능성 큼* — 거품의 *언제*보다 *반드시 꺼진다*에 무게. 닷컴 버블 비유로 갈 가능성 — 그때도 많은 회사가 망했지만 *기술(인터넷)은 살아남았고 그 위에서 진짜 가치가 만들어졌다*는 흐름. 대비 방향은 두 갈래로 나올 가능성:<br>
+    ① <strong>투자자·기업 차원</strong> — 과대 약속에 휩쓸리지 말고 *진짜 실용적 응용*을 찾는 회사를 봐라.<br>
+    ② <strong>사회·정책 차원</strong> — 거품이 꺼질 때 가장 다치는 건 *일자리를 잃은 노동자*. 재교육·직업 모기지·누진 법인세 같은 정책 쿠션이 필요.<br>
+    → Section 3(부의 분배) 흐름과 연결되는 자리. 거품 + 정책이 한 그림으로 묶임.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> AI bubble · dot-com pattern · "reason" is fiction · hype serves big tech · bubble deflates · technology survives · agrees with LeCun · how to prepare
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== S4 → S5 TRANSITION ===== -->
+<!-- ============================================ -->
+<div class="transition">
+  <span class="label">Transition</span>
+  <span class="en">"So real intelligence is far from arriving, and the bubble is real but the technology is real too. Now let's turn to a different question — should AI also have philosophy and ethics?"</span>
+  <div class="ko">그러니까 진짜 지능은 아직 한참 멀었고, 거품은 분명하지만 기술 자체도 진짜다. 이제 다른 질문으로 가보자 — AI에게도 철학과 윤리가 필요할까?</div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== SECTION 5 — PHILOSOPHY & ETHICS ===== -->
+<!-- ============================================ -->
+<h2 class="section">Section 5 · Does AI Need Philosophy and Ethics? <span class="ko">AI에게 철학과 윤리가 필요할까?</span></h2>
+
+<!-- Q5 -->
+<div class="qa-item">
+  <span class="qa-number">Q5</span>
+  <span class="qa-question-en">These days, Silicon Valley is hiring humanists and philosophers — sometimes filling seats developers used to hold. In the AI era, why does human thought, human language still matter? You studied computational linguistics yourself, and you've taught AI history, philosophy, and ethics at Stanford. From that background — what's your view?</span>
+  <div class="qa-question-ko">한국어 — 요즘 실리콘밸리는 개발자들이 떠난 자리에 인문학자와 철학자들을 새로 뽑는다고 한다. AI 시대에 인간의 사고, 인간의 언어가 왜 중요하다고 보시나? 교수님은 컴퓨터 언어학을 전공하셨고, 스탠퍼드에서 AI 역사·철학·윤리를 강의하셨다. 그 배경에서 — 어떻게 보시나?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="ko-summary">방향성: 카플란의 학문적 뿌리는 *컴퓨터 언어학*(UPenn 박사) + *과학사·과학철학*(시카고대 학사). 이 조합이 그의 강의·저작 전체를 관통함. 핵심 입장 두 갈래:<br>
+    ① <strong>AI는 통계적·구문론적 시스템이다.</strong> 단어 사이 상관관계만 처리할 뿐, 사회적·윤리적·인간적 맥락은 이해하지 못함. *세계는 언어 밖의 이해로 돌아간다.* 인문학자가 필요한 이유는 그 *언어 밖의 영역*을 다루기 위해서.<br>
+    ② <strong>AI 윤리는 기계가 윤리적이어야 한다는 게 아니라, 인간이 사회적으로 수용 가능한 행동을 기계에 프로그래밍하는 문제.</strong> 카플란의 시그니처 — *"기계는 윤리적일 필요가 없다, 다만 우리가 윤리적이라 받아들일 만한 방식으로 행동하기만 하면 된다."*<br>
+    → 그가 강조하는 더 큰 위험은 *책임의 사슬이 끊어지는 것* — 결정하는 사람과 행동하는 기계가 분리되면 자동화된 총이 아이를 쏴도 *아무도 책임지지 않는* 구조가 됨.</div>
+  </div>
+
+  <div class="qa-block quote">
+    <div class="label">인용 (Humans Need Not Apply, 2016.07.07)</div>
+    <div class="quote-en">"Machines don't have to be ethical — they just have to behave in ways that we find socially acceptable and ethical."</div>
+    <div class="quote-ko">기계는 윤리적일 필요가 없다. 단지 우리가 사회적으로 수용 가능하고 윤리적이라 여기는 방식으로 행동하면 된다.</div>
+  </div>
+
+  <div class="qa-block quote">
+    <div class="label">인용 (Humans Need Not Apply, 2016.07.07)</div>
+    <div class="quote-en">"When you break this chain of responsibility, nobody is responsible for the fact that that automated gun just shot six children."</div>
+    <div class="quote-ko">이 책임의 사슬이 끊어지면, 자동화된 총이 아이 여섯을 쐈을 때 아무도 책임지지 않게 된다.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> statistical/syntactic systems · world runs on understanding beyond language · humanists fill the gap · machines don't need ethics, behavior does · chain of responsibility · self-driving dilemma
+  </div>
+</div>
+
+<!-- Q5-1 -->
+<div class="qa-item">
+  <span class="qa-number">Q5-1</span>
+  <span class="qa-question-en">Building on that — about responsibility. A recent event raised serious questions about the ethics of AI use. The US-Iran war has shocked the world, and people are still worried. As an AI expert, how have you been watching this unfold?</span>
+  <div class="qa-question-ko">한국어 — 그 책임 이야기에서 이어가자면 — 최근 AI 사용의 윤리에 관한 일이 발생했다. 미국과 이란의 AI 전쟁에 전 세계인이 놀랐고, 여전히 걱정 중이다. 인공지능 전문가로서 이 사안을 어떻게 지켜보셨나?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="en-answer">"This isn't a question about technology — it's about responsibility. Machines don't have to be ethical. They just have to behave in ways we find socially acceptable. The real problem is what happens when you break the chain of responsibility — when the person making the decision and the machine taking the action are no longer connected. Then nobody is responsible when an automated system kills six children. I've been warning about exactly this for nearly a decade. The blame doesn't lie with the AI. It lies with the human designers, the institutions, the policies that decided to deploy these systems without keeping humans meaningfully in the loop."</div>
+    <div class="ko-summary">방향성: 이 질문은 카플란이 *오랫동안 준비해온 영역*에 정확히 떨어짐. 그가 9년 전부터 일관되게 말해 온 핵심 명제 두 개:<br>
+    ① <strong>기술의 문제가 아니라 책임의 문제다.</strong> 기계는 윤리적일 필요가 없다 — 우리가 윤리적이라 받아들일 만한 행동을 *프로그래밍*해야 한다. 잘못은 *AI 설계자, AI를 만든 인간*에게 있다.<br>
+    ② <strong>가장 큰 위험은 *책임의 사슬이 끊어지는 것.*</strong> 결정하는 사람과 행동하는 기계가 분리되면, *자동화된 총이 아이 여섯을 쐈을 때 아무도 책임지지 않는* 구조가 된다. 이 비유가 미·이란 전쟁의 학교 폭격 사건에 거의 정확히 적용됨.<br>
+    → 카플란이 *예언자처럼 9년 전 짚은 시나리오가 지금 일어나고 있는* 상황. 그가 이걸 알고 있다면 *"내가 책에서 정확히 이 위험을 경고했었다"* 톤으로 받을 가능성 큼. 다큐 핵심 사운드바이트 후보.</div>
+  </div>
+
+  <div class="qa-block followup" style="background:#fdf6e3; border-left-color:#a8915a;">
+    <div class="label" style="color:#8b6f2e;">📌 사실 검증 박스 (PD용)</div>
+    <div class="fu-ko" style="color:#444;">
+    • <strong>미·이란 전쟁 시작</strong> — 2026.02.28 'Operation Epic Fury' (미·이스라엘 공동) — Brookings, Washington Post<br>
+    • <strong>이란 사망자</strong> — 첫 38일간 13,000+ 표적 타격, 1,300명 이상 사망 (여성·아동 400+ 포함) — Al Jazeera, NPR, Arms Control Association<br>
+    • <strong>학교 폭격 사건</strong> — 2026.02.28 미납 미나브 Shajareh Tayyebeh 여학교 폭격, 168~170명 사망 (다수 어린이) — Chatham House, Arms Control Association<br>
+    • <strong>사용된 AI</strong> — Palantir의 <strong>Maven Smart System</strong> + 2024년 말부터 Anthropic의 <strong>Claude</strong> 결합 — Washington Post, Arms Control Association<br>
+    • <strong>책임 구조</strong> — CENTCOM Brad Cooper "인간이 최종 결정" 주장. 학교 사건은 "AI가 표적 리스트에 추가했으나 충분한 인간 감독 없었다"고 시인 (CENTCOM 사전평가)<br><br>
+    ⚠️ <strong>민감 포인트:</strong> Anthropic Claude가 미군 표적 시스템에 통합. 동시에 Anthropic은 *완전 자율 무기·대규모 감시 사용 금지* 정책 고수하다 트럼프 행정부와 충돌해 'supply chain risk' 블랙리스트에 오름 → Anthropic이 행정부 상대 소송 제기.<br><br>
+    ⚠️ <strong>9년 전 경고와 현재 사건의 일치도:</strong> 카플란의 2016년 강연에서 *"automated gun just shot six children, who's responsible?"* 발언이 학교 폭격 사건과 거의 정확히 맞물림. 인터뷰 중 그가 이 일치를 직접 언급할 가능성 매우 큼.
+    </div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> not technology, responsibility · chain of responsibility broken · machines don't need ethics · human designers accountable · 9 years of warning · Minab school strike · Maven + Claude · automation bias
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== S5 → S6 TRANSITION ===== -->
+<!-- ============================================ -->
+<div class="transition">
+  <span class="label">Transition</span>
+  <span class="en">"Now for our final big topic before we close. Let's bring this home — to Korea."</span>
+  <div class="ko">마무리 짓기 전 마지막 큰 주제다. 이제 한국 이야기로 가져와 보자.</div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== SECTION 6 — KOREA ===== -->
+<!-- ============================================ -->
+<h2 class="section">Section 6 · Korea's Future as a Top-3 AI Power <span class="ko">AI 3대 강국을 준비 중인 대한민국의 미래는?</span></h2>
+
+<!-- Q6 -->
+<div class="qa-item">
+  <span class="qa-number">Q6</span>
+  <span class="qa-question-en">Korea is pushing hard to become one of the top three AI nations. The government and private sector are pouring money into GPUs, building Korea's own foundation models, and connecting AI to flagship industries — semiconductors, displays, batteries. Between the US and China, what should Korea actually prioritize to become a real AI power?</span>
+  <div class="qa-question-ko">한국어 — 한국은 AI 3대 강국을 향해 강하게 밀어붙이고 있다. 정부와 민간이 GPU에 막대한 투자를 하면서 *독자 AI 파운데이션 모델* 개발에 힘을 쏟고 있고, 반도체·디스플레이·배터리 등 주력 산업도 뒷받침하고 있다. 미국과 중국 사이에서, 한국이 진짜 AI 강국이 되려면 무엇을 우선해야 할까?</div>
+
+  <div class="qa-block expected">
+    <div class="label">Expected Answer</div>
+    <div class="en-answer">"Honestly, I don't know Korea's industry in deep detail, but here's how I'd think about it. Don't try to compete with the US and China on foundation models — that's a race for the giants, and there's not much you can bring to the table at that level. The real value of AI won't come from the foundation models themselves. It'll come from the practical applications built on top of them — self-driving cars, manufacturing automation, healthcare, robotics. Korea already leads the world in semiconductors and displays. Those are exactly the kinds of physical, infrastructure-heavy industries where AI applications will create real economic value. So focus your capital and talent on the application layer, where you have unique strengths — not on chasing the model layer, where you don't."</div>
+    <div class="ko-summary">방향성: 카플란은 한국 산업 디테일에 익숙하지 않을 수 있지만, 그의 일관된 입장으로 추론하면 ① <strong>파운데이션 모델 경쟁은 빅테크의 게임</strong> — 한국이 *모델 층*에서 미국·중국과 경쟁하려는 건 비효율적. ② <strong>진짜 가치는 *응용층(application layer)*에서 나온다</strong> — 자율주행·로보틱스·제조 자동화·의료 — 한국이 이미 강한 *물리적 인프라 산업*과 결합되는 영역. ③ <strong>반도체·디스플레이 강점</strong>을 AI 시대 인프라와 어떻게 연결할지가 진짜 전략.</div>
+  </div>
+
+  <div class="qa-block followup">
+    <div class="label">Follow-up 1</div>
+    <div class="fu-en">"If you had to point to one specific area where Korea could really lead — what would it be?"</div>
+    <div class="fu-ko">한국어 — 한국이 진짜로 앞서갈 수 있는 한 분야를 꼽으신다면 어디일까?</div>
+  </div>
+
+  <div class="qa-block followup">
+    <div class="label">Follow-up 2</div>
+    <div class="fu-en">"But Korea is also trying to build something deeper than just buying GPUs — its own NPUs based on Korean HBM, going for what they call 'sovereign AI.' What do you think of that direction?"</div>
+    <div class="fu-ko">한국어 — 그런데 한국은 단순히 GPU를 사들이는 걸 넘어, 한국이 강한 HBM을 바탕으로 자체 NPU를 만들려고 한다 — 이른바 '소버린 AI(주권 AI)'다. 이 방향에 대해 어떻게 보시나?</div>
+    <div class="fu-expected">→ 방향성: 카플란이 *주권 AI / 자체 칩 설계* 자체에 대해 발췌문에서 직접 언급한 적 없음. 일반론으로 추론하면 두 갈래:<br>
+    ① <strong>방향성에는 동의 가능성 큼.</strong> 한국이 이미 강한 *반도체·메모리(HBM)* 기반에서 위로 올라가는 전략은 그가 강조하는 *"기존 강점에 AI 응용 결합"* 프레임과 정확히 맞물림. 단순 GPU 수입이 아니라 *공급망 자체 통제*는 그가 말한 *"capital and talent on the application layer"*보다 한 단계 더 야심찬 그림.<br>
+    ② <strong>현실적 회의도 가능성.</strong> 그의 거품론과 결합하면 — *모든 나라가 자체 모델·자체 칩에 자본을 쏟는 지금이 거품의 정점*일 수 있음. 거품이 꺼질 때 자체 NPU 투자가 살아남을지는 *실제 응용 수요*가 받쳐주느냐에 달림. 카플란이 신뢰하는 영역(반도체 = 진짜 가치)에 끌어들이는 자리.</div>
+  </div>
+
+  <div class="qa-block followup" style="background:#fdf6e3; border-left-color:#a8915a;">
+    <div class="label" style="color:#8b6f2e;">📌 사실 검증 박스 (PD용) — 한국 AI 정책 흐름</div>
+    <div class="fu-ko" style="color:#444;">
+    • <strong>K-Nvidia 프로젝트</strong> — 정부 주도, 'Sovereign AI' 목표<br>
+    • <strong>Rebellions / FuriosaAI</strong> — HBM3E 기반 NPU 양산 단계 (Rebel 100, RNGD 등)<br>
+    • <strong>SK하이닉스·삼성</strong> — 글로벌 HBM 시장 90% 점유<br>
+    • <strong>2026년 1월</strong> — AI 기본법 시행 (아시아·태평양 최초)<br>
+    • <strong>2026년 4월</strong> — Google AI Campus 1호 서울 설립 발표
+    </div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> not foundation models · application layer · semiconductors strength · don't compete with giants · self-driving · robotics · physical infrastructure · sovereign AI · HBM · K-Nvidia
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== COMMON QUESTIONS ===== -->
+<!-- ============================================ -->
+<h2 class="section">Common Questions <span class="ko">모든 출연자 공통 질문</span></h2>
+
+<div class="chapter-opener">
+  <div class="label">🎬 챕터 진입 영어 멘트</div>
+  <div class="en">Thank you, Professor. We've covered a lot. Before we wrap up, I have four final questions — these are the ones we ask every guest in the series. Same questions, very different answers.</div>
+  <div class="ko">한국어 — 감사하다, 교수님. 정말 많이 다뤘다. 마무리 전에 마지막 질문 네 개가 남았다. 이 시리즈의 모든 출연자에게 똑같이 드리는 공통 질문이다. 같은 질문, 매우 다른 답들.</div>
+</div>
+
+<!-- CQ1 -->
+<div class="qa-item">
+  <span class="qa-number">CQ1</span>
+  <span class="qa-question-en">Is AI a blessing or a curse? Will it bring an era of unprecedented prosperity and freedom — like <em>Star Trek</em>? Or will it become a disaster of endless struggle between humans and machines — like <em>The Terminator</em>?</span>
+  <div class="qa-question-ko">한국어 — AI는 축복인가 저주인가? 영화 〈스타트렉〉처럼 전례 없는 번영과 자유의 시대가 될까? 아니면 〈터미네이터〉처럼 기계와 인간의 끊임없는 투쟁으로 재앙이 될까?</div>
+
+  <div class="qa-block followup" style="background:#fdf6e3; border-left-color:#a8915a;">
+    <div class="label" style="color:#8b6f2e;">📌 PD 참고 — 카플란 입장</div>
+    <div class="fu-ko" style="color:#444;">카플란이 가장 단호하게 <em>Star Trek</em> 편. 그의 시그니처 사운드바이트 — <em>"It's more Star Trek than Terminator."</em> 단, 늘 따라붙는 단서: <em>"The transition will be protracted and brutal unless we pay attention to the right issues."</em> 조건부 낙관.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> Star Trek · not Terminator · protracted but bright · transition matters
+  </div>
+</div>
+
+<!-- CQ2 -->
+<div class="qa-item">
+  <span class="qa-number">CQ2</span>
+  <span class="qa-question-en">When AI surpasses humans — the so-called "singularity" — is a huge concern. Ray Kurzweil, author of <em>The Singularity Is Near</em>, has been predicting 2030 since he wrote that book 20 years ago. Elon Musk says it's already begun, and we're not observers but participants. When do you predict the singularity will arrive? And what are you personally preparing for the AI era?</span>
+  <div class="qa-question-ko">한국어 — AI가 인간을 초월하는 순간, '특이점'이 언제 오느냐도 초미의 관심사다. 〈특이점이 온다〉의 저자 레이 커즈와일은 그 책을 쓴 20년 전부터 지금까지 2030년이 특이점이라고 말해왔다. 일론 머스크는 이미 시대가 시작됐고, 우리는 관찰자가 아닌 참여자라고 한다. 교수님이 예상하는 특이점은 언제인가? 그리고 지금 AI 시대를 위해 무엇을 준비하고 계신가?</div>
+
+  <div class="qa-block followup" style="background:#fdf6e3; border-left-color:#a8915a;">
+    <div class="label" style="color:#8b6f2e;">📌 PD 참고 — 다른 인터뷰이와의 차별점</div>
+    <div class="fu-ko" style="color:#444;">
+    • <strong>커즈와일</strong> = 2030년 특이점<br>
+    • <strong>머스크</strong> = 이미 시작됨<br>
+    • <strong>리트먼</strong> = 시점 못 박지 않음. *"언젠가, 강화학습 돌파 후"*<br>
+    • <strong>카플란</strong> = <strong>특이점 자체에 회의.</strong> <em>"Machines are not people. There's no roadmap from here to there."</em> 커즈와일·머스크 둘 다 *마케팅·과장* 쪽으로 본다. *"질문 자체가 잘못됐다"* 톤.<br>
+    → 5인 중 <strong>가장 단호한 회의</strong>가 나올 자리. 본인 준비는 — 그가 *작가·강연자·연구자*로 계속 활동 중이라는 사실 자체가 답일 수 있음.
+    </div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> singularity skeptic · question is wrong · machines aren't people · capable ≠ intelligent · Kurzweil/Musk skepticism
+  </div>
+</div>
+
+<!-- CQ3 -->
+<div class="qa-item">
+  <span class="qa-number">CQ3</span>
+  <span class="qa-question-en">Some say that in the AI era, "Renaissance people" will thrive. What's your take?</span>
+  <div class="qa-question-ko">한국어 — AI 시대에는 *르네상스적 인간* 이 잘 살아갈 수 있다고 한다. 교수님의 생각은 어떤가?</div>
+
+  <div class="qa-block followup" style="background:#fdf6e3; border-left-color:#a8915a;">
+    <div class="label" style="color:#8b6f2e;">📌 PD 참고</div>
+    <div class="fu-ko" style="color:#444;">카플란이 발췌문에서 직접 *"르네상스적 인간"* 표현 사용한 적은 없음. 그러나 그의 미래 직업 그림 — <em>경쟁 게이머·장인·플로리스트·테니스 프로·파티 플래너</em> — 이 다양성이 그의 답과 일맥상통. *"좁고 정의된 단일 작업이 위험하다"*고 한 만큼, *여러 영역을 넘나드는 능력*이 안전하다는 답이 자연스러움. 본인 이력(컴퓨터·언어학·과학사·기업가·작가·학자)이 그 자체로 르네상스적인 사례.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> Renaissance person · multi-domain · narrow duties at risk · diverse activities · Kaplan as living example
+  </div>
+</div>
+
+<!-- CQ4 -->
+<div class="qa-item">
+  <span class="qa-number">CQ4</span>
+  <span class="qa-question-en">If you had to predict — 10 years from now, and 100 years from now — how will AI and human life have changed? And if there's just one thing humanity manages to keep until the very end, what would it be? Love? Humanity? Meaning? Hope?</span>
+  <div class="qa-question-ko">한국어 — 지금부터 10년 후, 그리고 100년 후의 미래를 예측한다면? 인공지능과 인간의 삶은 어떻게 달라져 있을까? 마지막까지 *인간이 지켜낸* 단 하나가 있다면? 인류애, 사랑, 인간의 의미와 가치, 희망 — 어떤 것일까?</div>
+
+  <div class="qa-block followup" style="background:#fdf6e3; border-left-color:#a8915a;">
+    <div class="label" style="color:#8b6f2e;">📌 PD 참고 — 카플란 입장</div>
+    <div class="fu-ko" style="color:#444;">카플란이 자유롭게 풀 수 있는 자리. 그의 일관된 입장 — <em>기계는 사람이 아니다, 사람만이 가진 것은 사람이 가진다.</em> 발췌문에서 그가 강조하는 <em>human touch — sympathy, companionship, personal service</em>가 마지막까지 남는 답이 될 가능성. 100년 후 — 그는 *경제가 40년마다 두 배 성장한다*는 점을 반복 강조하므로, *부의 풍요·노동 시간 감소·여가 중심 사회* 그림 가능.</div>
+  </div>
+
+  <div class="qa-keywords">
+    <span class="label">Keywords</span> 10 years · 100 years · human touch survives · sympathy · companionship · economy doubles · leisure-centered society · machines aren't people
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== ADDITIONAL QUESTIONS ===== -->
+<!-- ============================================ -->
+<h2 class="section">Additional Questions <span class="ko">현장 추가 질문 자리 · On-the-spot</span></h2>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">▶</span> 진입 영어 멘트 — 본 인터뷰 끝난 직후</div>
+  <div class="stage-desc">[ 본 질문지 마지막 답변 후. 시간을 잠깐 더 받기 위한 양해. ]</div>
+  <div class="en">Could I have just a few more minutes? I'd like to take a moment to look back through my notes and check if there's anything we didn't cover. Just give me a moment to organize my thoughts, and I'll come back with a couple more questions.</div>
+  <div class="ko">한국어 — 잠깐 시간을 조금만 더 주실 수 있으실까? 메모를 한 번 훑어보면서 우리가 못 다룬 게 있는지 확인하고 싶다. 잠깐만 정리하고 한두 가지 질문 더 드리겠다.</div>
+  <div class="note">"a few more minutes" — 부담 없이 시간 받는 표현. *"organize my thoughts"* — 인터뷰어가 신중하다는 인상.</div>
+</div>
+
+<div class="three-col-block" style="background:#fff8e8; border-left:3px solid #d4a843;">
+  <div class="label" style="color:#8b6f2e;">📝 현장에서 떠오르는 질문 메모용</div>
+  <div style="font-size:9.5pt; color:#444; margin-top:6px;">
+    인터뷰가 흘러가면서 자연스럽게 더 묻고 싶어지는 지점이 생긴다. 그가 한 답변 중 따로 짚고 싶은 표현, 미처 답변하지 못하고 넘어간 부분, 시청자에게 풀어줘야 할 개념 — 이 자리에 추가 질문을 즉석에서 넣을 것.
+  </div>
+  <div style="margin-top:10px; padding-top:10px; border-top:1px dashed #d0c8a8;">
+    <div style="font-size:9pt; color:#8b6f2e; font-weight:700; letter-spacing:0.05em; margin-bottom:6px;">자주 쓸 만한 추가 질문 프레임</div>
+    <ul style="margin:0; padding-left:18px; font-size:9.5pt;">
+      <li><em>"You said earlier — [____]. Could you say a bit more about that?"</em><br>
+      한국어 — *"아까 [_____]라고 하셨다. 조금 더 설명해 주실 수 있을지?"*</li>
+      <li style="margin-top:6px;"><em>"Going back to something you mentioned — [____]. What did you mean exactly?"</em><br>
+      한국어 — *"앞에서 [_____] 라고 하신 부분으로 돌아가고 싶다. 정확히 어떤 의미였는지?"*</li>
+      <li style="margin-top:6px;"><em>"For our viewers who may not be familiar — could you explain [____] in simple terms?"</em><br>
+      한국어 — *"시청자가 잘 모를 수 있는데, [_____]를 쉬운 말로 풀어주실 수 있을지?"*</li>
+      <li style="margin-top:6px;"><em>"Just one more — what would you say to someone who disagrees with that?"</em><br>
+      한국어 — *"하나만 더 — 그 의견에 동의하지 않는 사람에게는 어떻게 말씀하시겠나?"*</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== CLOSING — PHASE 5 ===== -->
+<!-- ============================================ -->
+<h2 class="section">⑤ Phase 5 — Wrap &amp; Gift <span class="ko">· 마무리, 선물, 그리고 카메라가 멈추기 전 (자택 떠나기)</span></h2>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">5-1)</span> Formal on-camera closing — 자택 환대 감사 (수미상관)</div>
+  <div class="stage-desc">[ 카메라 ON. 마무리 멘트. ]</div>
+  <div class="en">Professor Kaplan — this has been genuinely illuminating. Thank you so much for your time, and for speaking with us so openly. And again, thank you for opening up your home to us today. On behalf of YTN and 〈The Prompt〉, we are truly grateful.</div>
+  <div class="ko">한국어 — 카플란 교수님, 오늘 정말 많은 것을 배웠다. 이렇게 솔직하게 이야기해주셔서 진심으로 감사드린다. 그리고 다시 한 번, 오늘 자택까지 열어주신 데 깊이 감사드린다. YTN 〈더 프롬프트〉를 대표해서 깊이 감사드린다.</div>
+  <div class="note">"opening up your home" — 오프닝과 수미상관. 자택 방문 환대에 대한 감사를 한 번 더 분명히.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">5-2)</span> 선물 증정 (on camera)</div>
+  <div class="en">We brought a couple of small gifts from Korea. The first is a miniature replica of the Pensive Bodhisattva, one of the most beloved figures in Korean art history. The original is at the National Museum of Korea, from the 6th century. It's a figure caught in deep thought — which felt like the right gift for someone who spends his life thinking about big questions.</div>
+  <div class="ko">한국어 — 한국에서 작은 선물 두 가지를 가져왔다. 첫 번째는 한국 미술사에서 가장 사랑받는 작품 중 하나인 반가사유상의 미니어처다. 원본은 6세기에 만들어진 것으로, 국립중앙박물관에 있다. 깊은 생각에 잠긴 모습 — 큰 질문을 고민하며 평생을 살아오신 분께 어울리는 선물이라 생각했다.</div>
+  <div class="gift-name">🎁 ① 반가사유상 (Pensive Bodhisattva) 미니어처 · 〈더 프롬프트〉 모든 출연자 공통</div>
+  <div class="en" style="margin-top:10px;">And the second — this is a Korean dojang, a personal name seal. We had your name engraved on it. In Korea, this is what we use instead of a signature on official documents — books, contracts, paintings. We thought you should have your own.</div>
+  <div class="ko">한국어 — 그리고 두 번째 선물은 한국의 *도장*이다. 교수님 영문 이름을 새겨두었다. 한국에서는 공식 문서·책·계약서·그림 등에 사인 대신 이걸 찍는다. 교수님께서도 본인의 도장을 갖고 계셨으면 했다.</div>
+  <div class="gift-name">🎁 ② 영문 이름 새긴 한국 도장 (Korean Name Seal · Dojang) · 출연자별 개별 제작</div>
+  <div class="note">"caught in deep thought" — 사상가에게 가장 어울리는 메시지. 한국 문화 + 사유의 자세 = 본 프로그램 콘셉트와 직결. 도장은 영문 이름 사전 확인 필수 — 본인 이름 자기 손으로 찍어볼 수 있게 인주(stamp pad) 함께 준비.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">5-3)</span> Off-camera 마무리 — 못 다룬 것 챙기기</div>
+  <div class="stage-desc">[ 카메라 계속 돌릴 것. 인터뷰 직후 캐주얼한 말이 가장 좋은 컷이 되는 경우 많음. ]</div>
+  <div class="en">Is there anything you felt we didn't get to — anything you'd like to add?</div>
+  <div class="ko">한국어 — 혹시 우리가 못 다룬 것 중에 꼭 하고 싶으셨던 말씀이 있으신지?</div>
+  <div class="note">⚠️ 카메라 끄지 말 것. 본인이 긴장 풀린 상태에서 나오는 발언이 본편 인서트로 가장 강력함.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">5-4)</span> 자택 인서트 촬영 가능 여부 확인 (자택 시나리오 맞춤)</div>
+  <div class="en">One more thing — would it be alright if our team captures a few more shots around the house? Just some inserts — the books on your shelf, the windows, the rooms — to give viewers a sense of where this conversation happened.</div>
+  <div class="ko">한국어 — 한 가지만 더 — 저희 팀이 집 안 몇 군데를 인서트로 좀 더 촬영해도 될까? 책장, 창가, 방들 — 시청자에게 이 대화가 이뤄진 공간의 느낌을 전달하고 싶다.</div>
+  <div class="note">자택 방문이라 "연구실 촬영" 대신 "집 인서트". 부드럽게 묻고 NO 하면 즉시 깔끔하게 받아들이고 다음으로. 본인이 신경 쓰는 사적 공간이 있을 수 있음.</div>
+</div>
+
+<div class="stage-item">
+  <div class="scene"><span class="num">5-5)</span> 자택 떠나기 — 작별 인사</div>
+  <div class="en">Thank you again for having us in your home, Professor. We'll be in touch about the air date — we'd love to send you the final cut when it's ready.</div>
+  <div class="ko">한국어 — 다시 한 번 자택에 초대해주셔서 감사하다, 교수님. 방영 일정 잡히면 연락드리겠다. 편집본 나오면 꼭 먼저 보내드리겠다.</div>
+  <div class="note">자택을 떠날 때 마지막으로 한 번 더 자택 환대 감사. 짧고 따뜻하게.</div>
+</div>
+
+<!-- ============================================ -->
+<!-- ===== HANDY EXPRESSIONS ===== -->
+<!-- ============================================ -->
+<h2 class="section">Handy Expressions <span class="ko">현장에서 자주 쓸 영어 표현 풀세트</span></h2>
+
+<div style="font-size:9.5pt; color:#666; margin-bottom:14px; font-style:italic;">실전에서 자주 꺼낼 수 있는 핵심 표현들. 외우지 말고 *손에 익히는* 게 목표. 이 중 5-7개만 자연스럽게 나와도 충분.</div>
+
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+
+  <div class="three-col-block">
+    <div class="label">🤝 맞장구 · 답변 듣고 반응</div>
+    <ul style="font-size:9.5pt;">
+      <li><em>"That's a great point."</em> <span style="color:#888;">— 동의하며 힘 실어줄 때</span></li>
+      <li><em>"Wow, thank you for your perspective."</em> <span style="color:#888;">— 독특한 관점에 감탄</span></li>
+      <li><em>"Very interesting line of thinking."</em> <span style="color:#888;">— 사고의 흐름 자체를 칭찬</span></li>
+      <li><em>"Absolutely, that's a very thoughtful answer."</em> <span style="color:#888;">— 깊이 있는 답변</span></li>
+      <li><em>"Our viewers will be interested in this, thank you."</em> <span style="color:#888;">— TV용 마무리</span></li>
+    </ul>
+  </div>
+
+  <div class="three-col-block">
+    <div class="label">🔍 더 알아보기 · 풀어달라고 할 때</div>
+    <ul style="font-size:9.5pt;">
+      <li><em>"What do you mean by that exactly?"</em> <span style="color:#888;">— 명확히 풀어달라</span></li>
+      <li><em>"Could you explain that a bit more?"</em> <span style="color:#888;">— 조금 더 설명 요청</span></li>
+      <li><em>"Can you give me an example?"</em> <span style="color:#888;">— 구체 예시 요청</span></li>
+      <li><em>"How does that work exactly?"</em> <span style="color:#888;">— 작동 방식</span></li>
+      <li><em>"What does that involve?"</em> <span style="color:#888;">— 구체적으로 무슨 일이</span></li>
+    </ul>
+  </div>
+
+  <div class="three-col-block">
+    <div class="label">🔄 질문 자연스럽게 이어가기</div>
+    <ul style="font-size:9.5pt;">
+      <li><em>"That connects really well to my next question."</em> <span style="color:#888;">— 자연스러운 전환</span></li>
+      <li><em>"Building on that —"</em> <span style="color:#888;">— 앞 답변 이어받아 발전</span></li>
+      <li><em>"That actually brings up something I wanted to ask."</em> <span style="color:#888;">— 질문 자연스럽게 꺼내기</span></li>
+      <li><em>"Let me follow up on that."</em> <span style="color:#888;">— 추가 질문</span></li>
+      <li><em>"I'd love to dig a little deeper into that."</em> <span style="color:#888;">— 더 깊이</span></li>
+    </ul>
+  </div>
+
+  <div class="three-col-block">
+    <div class="label">🎯 확인 / 정리</div>
+    <ul style="font-size:9.5pt;">
+      <li><em>"So, if I understand correctly, you're saying —"</em> <span style="color:#888;">— 이해 되짚기</span></li>
+      <li><em>"Just to make sure I got that right —"</em> <span style="color:#888;">— 오해 방지</span></li>
+      <li><em>"That's a fascinating way to put it."</em> <span style="color:#888;">— 표현에 감탄</span></li>
+      <li><em>"So, to summarize —"</em> <span style="color:#888;">— 답변 짧게 정리</span></li>
+      <li><em>"In other words —"</em> <span style="color:#888;">— 다른 말로 풀기</span></li>
+    </ul>
+  </div>
+
+  <div class="three-col-block">
+    <div class="label">⏸ 시간 벌기 / 잠깐 멈추기</div>
+    <ul style="font-size:9.5pt;">
+      <li><em>"That's such a rich question — let me come back to it."</em> <span style="color:#888;">— 바로 답 못할 때</span></li>
+      <li><em>"Give me one moment to think about this."</em> <span style="color:#888;">— 생각할 시간</span></li>
+      <li><em>"Let me rephrase that."</em> <span style="color:#888;">— 질문 다시 던지기</span></li>
+      <li><em>"Bear with me for a second —"</em> <span style="color:#888;">— 잠시 기다려달라</span></li>
+      <li><em>"That's a lot to unpack."</em> <span style="color:#888;">— 큰 질문 인정</span></li>
+    </ul>
+  </div>
+
+  <div class="three-col-block">
+    <div class="label">🙉 못 알아들었을 때</div>
+    <ul style="font-size:9.5pt;">
+      <li><em>"Sorry, could you say that again?"</em> <span style="color:#888;">— 가장 기본</span></li>
+      <li><em>"I want to make sure I understood — did you say [____]?"</em> <span style="color:#888;">— 핵심 단어 짚어 확인</span></li>
+      <li><em>"Just so I follow — could you slow down a little?"</em> <span style="color:#888;">— 천천히 해달라</span></li>
+      <li><em>"I'm not sure I caught that — would you mind repeating?"</em> <span style="color:#888;">— 정중한 재요청</span></li>
+      <li><em>"One more time, please — I want to get this right."</em> <span style="color:#888;">— 한 번만 더</span></li>
+    </ul>
+  </div>
+
+  <div class="three-col-block">
+    <div class="label">🎤 전환 / 마무리</div>
+    <ul style="font-size:9.5pt;">
+      <li><em>"I'd like to shift gears a little."</em> <span style="color:#888;">— 주제 전환</span></li>
+      <li><em>"Moving on to a slightly different topic —"</em> <span style="color:#888;">— 새 섹션</span></li>
+      <li><em>"We're coming up on our last few questions."</em> <span style="color:#888;">— 거의 다 왔다</span></li>
+      <li><em>"Before we wrap up —"</em> <span style="color:#888;">— 마지막 질문 예고</span></li>
+      <li><em>"I have one final question for you."</em> <span style="color:#888;">— 마지막 질문 선언</span></li>
+    </ul>
+  </div>
+
+  <div class="three-col-block">
+    <div class="label">💡 정중한 이견 / 비판자 관점</div>
+    <ul style="font-size:9.5pt;">
+      <li><em>"That's interesting — some people might argue the opposite."</em> <span style="color:#888;">— 정중한 반론</span></li>
+      <li><em>"How would you respond to critics who say —"</em> <span style="color:#888;">— 비판자 관점 꺼내기</span></li>
+      <li><em>"I want to push back gently on that —"</em> <span style="color:#888;">— 살짝 반박</span></li>
+      <li><em>"What would you say to someone who disagrees?"</em> <span style="color:#888;">— 다른 시각 유도</span></li>
+      <li><em>"Isn't there a tension between X and Y?"</em> <span style="color:#888;">— 모순 지적</span></li>
+    </ul>
+  </div>
+
+  <div class="three-col-block">
+    <div class="label">✨ 감사 / 마무리 인사</div>
+    <ul style="font-size:9.5pt;">
+      <li><em>"Thank you so much for sharing that."</em> <span style="color:#888;">— 답변에 감사</span></li>
+      <li><em>"That was really illuminating."</em> <span style="color:#888;">— 깨달음 표현</span></li>
+      <li><em>"I really appreciate your candor."</em> <span style="color:#888;">— 솔직함에 감사</span></li>
+      <li><em>"This has been a genuine pleasure."</em> <span style="color:#888;">— 인터뷰 자체 감사</span></li>
+      <li><em>"On behalf of YTN, thank you."</em> <span style="color:#888;">— 공식 감사</span></li>
+    </ul>
+  </div>
+
+</div>
+
+<div style="margin-top:14px; padding:10px 14px; background:#fff8e8; border-left:3px solid #d4a843; font-size:9.5pt; color:#444;">
+  <strong>🎯 사용 팁</strong> — 이 중 <strong>5-7개만</strong> 자연스럽게 나오면 충분. 특히 <em>"That's a great point"</em> / <em>"Could you explain that a bit more?"</em> / <em>"That connects really well to my next question."</em> / <em>"Let me follow up on that."</em> — 이 네 개는 무조건 입에 붙여놓을 것. 맞장구는 너무 자주 쓰면 어색하니까 <strong>정말 임팩트 있을 때만</strong>.
+</div>
+
+<div style="margin-top:10px; padding:10px 14px; background:#f0f4f0; border-left:3px solid #6b8e6b; font-size:9.5pt; color:#444;">
+  <strong>🗣 발음 주의</strong> — <em>illuminating</em> = 이-루-미-네이팅 (강세: 두 번째 음절) / <em>candor</em> = 캔-더 (솔직함) / <em>thoughtful</em> = 쏘-풀 (th는 혀 내밀고) / <em>perspective</em> = 퍼-스펙-티브 (강세: 두 번째)
+</div>
+
+<!-- ============================================ -->
+<!-- ===== FOOTER ===== -->
+<!-- ============================================ -->
+<div class="doc-footer">
+  YTN 〈THE PROMPT〉 &nbsp;·&nbsp; JERRY KAPLAN &nbsp;·&nbsp; 2026.05.06
+</div>
+
+</body>
+</html>
